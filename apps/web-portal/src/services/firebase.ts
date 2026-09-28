@@ -32,7 +32,7 @@ const envApiKey = import.meta.env.VITE_FIREBASE_API_KEY;
 export const isLiveFirebaseConfigured = Boolean(envApiKey && envApiKey.trim() !== '' && !envApiKey.includes('YOUR_'));
 
 export const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || 'AIzaSyDGt2wbEVaBDDLYLrDxnaOi35gWul08OFs',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || '',
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || 'kisaansaathi-28cec.firebaseapp.com',
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || 'kisaansaathi-28cec',
   storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || 'kisaansaathi-28cec.firebasestorage.app',

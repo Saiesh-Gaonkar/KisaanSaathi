@@ -32,7 +32,7 @@ from app.formulas import (
 )
 
 BASE_URL = "http://127.0.0.1:8000"
-WEB_API_KEY = "AIzaSyDGt2wbEVaBDDLYLrDxnaOi35gWul08OFs"
+WEB_API_KEY = os.environ.get("FIREBASE_WEB_API_KEY", "")
 
 def test_baseline_formulas():
     print("\n[CHECK 1/5] Validating Baseline Mathematical Formulas (Spec §7)...")
