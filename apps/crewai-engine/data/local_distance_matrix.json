@@ -3,5 +3,14 @@
   "Hubballi-Dharwad": { "distance_km": 22.0, "duration_hr": 0.5 },
   "Belagavi-Dharwad": { "distance_km": 76.0, "duration_hr": 1.6 },
   "Hubballi-Gadag": { "distance_km": 55.0, "duration_hr": 1.1 },
-  "Hubballi-Haveri": { "distance_km": 72.0, "duration_hr": 1.4 }
+  "Hubballi-Haveri": { "distance_km": 72.0, "duration_hr": 1.4 },
+  "Hubballi-Koppal": { "distance_km": 118.0, "duration_hr": 2.3 },
+  "Hubballi-Davanagere": { "distance_km": 145.0, "duration_hr": 2.6 },
+  "Hubballi-Bengaluru": { "distance_km": 412.0, "duration_hr": 6.8 },
+  "Dharwad-Gadag": { "distance_km": 74.0, "duration_hr": 1.5 },
+  "Dharwad-Haveri": { "distance_km": 90.0, "duration_hr": 1.7 },
+  "Belagavi-Gadag": { "distance_km": 148.0, "duration_hr": 3.0 },
+  "Kolar-Bengaluru": { "distance_km": 68.0, "duration_hr": 1.5 },
+  "Hassan-Bengaluru": { "distance_km": 183.0, "duration_hr": 3.3 },
+  "Davanagere-Bengaluru": { "distance_km": 265.0, "duration_hr": 4.4 }
 }

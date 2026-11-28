@@ -1,0 +1,50 @@
+{
+  "language": "pa",
+  "intents": {
+    "PESTICIDE_DOSE_REFUSAL": {
+      "priority": 100,
+      "keywords": ["ਕਿਹੜੀ ਦਵਾਈ", "ਕੀਟਨਾਸ਼ਕ ਨਾਮ", "ਕਿੰਨੀ ਦਵਾਈ", "ਕਿੰਨਾ ਐਮਐਲ", "ਮਾਤਰਾ"]
+    },
+    "LOAN_SUBSIDY_OUT_OF_SCOPE": {
+      "priority": 95,
+      "keywords": ["ਕਰਜ਼ਾ", "ਲੋਨ", "ਸਬਸਿਡੀ", "ਫ਼ਸਲ ਬੀਮਾ", "ਕੇਸੀਸੀ"]
+    },
+    "SHC_SCAN": {
+      "priority": 90,
+      "keywords": ["ਮਿੱਟੀ ਸਿਹਤ ਕਾਰਡ", "ਸਿਹਤ ਕਾਰਡ ਸਕੈਨ", "ਕਾਰਡ ਸਕੈਨ"]
+    },
+    "CONFIRM_ACTION": {
+      "priority": 85,
+      "exact_tokens": ["ਹਾਂ", "ਹਾਂਜੀ", "ਠੀਕ ਹੈ", "ਪੱਕਾ"]
+    },
+    "SEASONAL_RISK": {
+      "priority": 75,
+      "keywords": ["ਕੋਹਰਾ", "ਪਾਲਾ", "ਗਰਮੀ", "ਧੁੰਦ"]
+    },
+    "SPRAY_WINDOW": {
+      "priority": 70,
+      "keywords": ["ਛਿੜਕਾਅ", "ਸਪਰੇਅ"]
+    },
+    "IRRIGATION_CHECK": {
+      "priority": 65,
+      "keywords": ["ਸਿੰਚਾਈ", "ਪਾਣੀ ਦੇਣਾ", "ਪਾਣੀ ਲਾਉਣਾ", "ਪਾਣੀ ਦਿੱਤਾ", "ਕੱਲ੍ਹ ਪਾਣੀ", "ਮੋਟਰ", "ਖੜ੍ਹਾ ਪਾਣੀ", "ਨਮੀ"]
+    },
+    "SELL_OR_HOLD": {
+      "priority": 60,
+      "keywords": ["ਵੇਚਣਾ", "ਵੇਚੀਏ", "ਮੰਡੀ", "ਐਮਐਸਪੀ", "ਕੋਲਡ ਸਟੋਰੇਜ", "ਗੋਦਾਮ", "ਭਾਅ"],
+      "negations": ["ਨਾ ਵੇਚੋ", "ਵੇਚਣਾ ਨਹੀਂ", "ਮਤ ਵੇਚੋ"]
+    },
+    "SOIL_HEALTH": {
+      "priority": 55,
+      "keywords": ["ਖਾਦ", "ਯੂਰੀਆ", "ਡੀਏਪੀ", "ਮਿੱਟੀ ਪਰਖ", "ਐਨਪੀਕੇ"]
+    },
+    "PLOT_SETUP": {
+      "priority": 50,
+      "keywords": ["ਨਵਾਂ ਖੇਤ", "ਨਵਾਂ ਪਲਾਟ", "ਖੇਤ ਜੋੜੋ", "ਪਲਾਟ ਜੋੜੋ"]
+    },
+    "GREETING": {
+      "priority": 20,
+      "exact_tokens": ["ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "ਨਮਸਤੇ"]
+    }
+  }
+}

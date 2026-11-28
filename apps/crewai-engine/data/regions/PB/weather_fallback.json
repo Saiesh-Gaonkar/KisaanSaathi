@@ -1,0 +1,17 @@
+{
+  "PB_LDH": {
+    "kharif": { "avg_rain_mm_month": 175.0, "avg_temp_min_c": 25.0, "avg_temp_max_c": 34.5, "avg_humidity_pct": 74.0, "avg_et0_mm_day": 4.8, "source": "PAU Agromet Observatory Normal (Ludhiana)", "year": 2025, "verified": true },
+    "rabi": { "avg_rain_mm_month": 24.0, "avg_temp_min_c": 8.5, "avg_temp_max_c": 22.8, "avg_humidity_pct": 68.0, "avg_et0_mm_day": 2.6, "source": "PAU Agromet Observatory Normal (Ludhiana)", "year": 2025, "verified": true },
+    "summer": { "avg_rain_mm_month": 22.0, "avg_temp_min_c": 22.0, "avg_temp_max_c": 39.2, "avg_humidity_pct": 38.0, "avg_et0_mm_day": 6.8, "source": "PAU Agromet Observatory Normal (Ludhiana)", "year": 2025, "verified": true }
+  },
+  "PB_AMR": {
+    "kharif": { "avg_rain_mm_month": 160.0, "avg_temp_min_c": 24.8, "avg_temp_max_c": 34.8, "avg_humidity_pct": 72.0, "avg_et0_mm_day": 4.9, "source": "Indicative IMD Normal (Amritsar)", "year": 2025, "verified": false },
+    "rabi": { "avg_rain_mm_month": 28.0, "avg_temp_min_c": 7.5, "avg_temp_max_c": 21.8, "avg_humidity_pct": 70.0, "avg_et0_mm_day": 2.4, "source": "Indicative IMD Normal (Amritsar)", "year": 2025, "verified": false },
+    "summer": { "avg_rain_mm_month": 20.0, "avg_temp_min_c": 21.5, "avg_temp_max_c": 39.5, "avg_humidity_pct": 36.0, "avg_et0_mm_day": 6.9, "source": "Indicative IMD Normal (Amritsar)", "year": 2025, "verified": false }
+  },
+  "PB_PTA": {
+    "kharif": { "avg_rain_mm_month": 170.0, "avg_temp_min_c": 25.0, "avg_temp_max_c": 34.6, "avg_humidity_pct": 73.0, "avg_et0_mm_day": 4.7, "source": "Indicative IMD Normal (Patiala)", "year": 2025, "verified": false },
+    "rabi": { "avg_rain_mm_month": 22.0, "avg_temp_min_c": 8.8, "avg_temp_max_c": 23.0, "avg_humidity_pct": 66.0, "avg_et0_mm_day": 2.7, "source": "Indicative IMD Normal (Patiala)", "year": 2025, "verified": false },
+    "summer": { "avg_rain_mm_month": 25.0, "avg_temp_min_c": 22.2, "avg_temp_max_c": 39.0, "avg_humidity_pct": 39.0, "avg_et0_mm_day": 6.7, "source": "Indicative IMD Normal (Patiala)", "year": 2025, "verified": false }
+  }
+}

@@ -1,0 +1,895 @@
+{
+  "schema_version": "2.1",
+  "source": "ICAR / UAS-Dharwad Package of Practices",
+  "mandatory_kvk_disclaimer": "Consult your local Krishi Vigyan Kendra (KVK) or Taluk Agriculture Officer before chemical application.",
+  "treatments": {
+    "tomato_early_blight": {
+      "treatment_id": "trt_tomato_early_blight",
+      "crop_id": "tomato",
+      "disease_label": "tomato_early_blight",
+      "display_name": "Tomato Early Blight (Alternaria solani)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Azoxystrobin 23% SC",
+      "dosage": "2.0 g/L water (Mancozeb) or 1.0 mL/L water (Azoxystrobin)",
+      "phi_days": 7,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Remove and destroy infected lower leaves immediately",
+        "Avoid overhead irrigation late in the afternoon",
+        "Maintain proper plant spacing for canopy airflow"
+      ],
+      "localized_summary": {
+        "en": "Remove infected lower leaves and spray Mancozeb 75% WP (2 g/L) on a dry day (7-day pre-harvest interval).",
+        "kn": "ಸೋಂಕಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ಮಳೆ ಇಲ್ಲದ ದಿನ ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ (7 ದಿನಗಳ ಕಟಾವು ಪೂರ್ವ ಅಂತರ).",
+        "hi": "संक्रमित निचली पत्तियां हटाएं और सूखे दिन मैन्कोजेब 75% WP (2 ग्राम/लीटर) का छिड़काव करें (7 दिन की कटाई-पूर्व अवधि)।",
+        "mr": "संक्रमित खालची पाने काढून टाका आणि कोरड्या दिवशी मॅन्कोझेब 75% WP (2 ग्रॅम/लिटर) फवारणी करा (7 दिवस काढणीपूर्व कालावधी)."
+      }
+    },
+    "tomato_late_blight": {
+      "treatment_id": "trt_tomato_late_blight",
+      "crop_id": "tomato",
+      "disease_label": "tomato_late_blight",
+      "display_name": "Tomato Late Blight (Phytophthora infestans)",
+      "category": "fungal",
+      "chemical_active": "Cymoxanil 8% + Mancozeb 64% WP or Metalaxyl-M + Mancozeb",
+      "dosage": "2.5 g/L water",
+      "phi_days": 10,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Improve field drainage and avoid water stagnation",
+        "Uproot severely blighted plants away from healthy rows"
+      ],
+      "localized_summary": {
+        "en": "Improve drainage and apply Cymoxanil 8% + Mancozeb 64% WP (2.5 g/L) when leaves are dry (10-day PHI).",
+        "kn": "ನೀರು ಬಸಿದುಹೋಗುವಂತೆ ಮಾಡಿ ಮತ್ತು ಎಲೆಗಳು ಒಣಗಿರುವಾಗ ಸೈಮೋಕ್ಸಾನಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "जल निकासी सुधारें और पत्तियां सूखी होने पर साइमोक्सैनिल + मैन्कोजेब (2.5 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "पाण्याचा निचरा सुधारा आणि पाने कोरडी असताना सायमोक्सॅनिल + मॅन्कोझेब (2.5 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "tomato_leaf_curl": {
+      "treatment_id": "trt_tomato_leaf_curl",
+      "crop_id": "tomato",
+      "disease_label": "tomato_leaf_curl",
+      "display_name": "Tomato Leaf Curl Virus (ToLCV)",
+      "category": "viral",
+      "chemical_active": "None for virus; vector whitefly control via Imidacloprid 17.8% SL or Neem oil 1500 ppm",
+      "dosage": "0.3 mL/L (Imidacloprid) or 3.0 mL/L (Neem oil) for whitefly vector only",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Rogue out and bury virus-infected plants early",
+        "Install yellow sticky traps (12-15 per acre) for whiteflies",
+        "Keep bunds free of weed hosts"
+      ],
+      "localized_summary": {
+        "en": "No chemical cures viral infection; uproot infected plants early and use yellow sticky traps with Neem oil (3 mL/L) against whitefly vectors.",
+        "kn": "ವೈರಸ್‌ಗೆ ನೇರ ಔಷಧವಿಲ್ಲ; ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ ಮತ್ತು ಬಿಳಿನೊಣ ನಿಯಂತ್ರಣಕ್ಕೆ ಹಳದಿ ಅಂಟು ಬಲೆ ಹಾಗೂ ಬೇವಿನ ಎಣ್ಣೆ (3 ಮಿ.ಲೀ/ಲೀಟರ್) ಬಳಸಿ.",
+        "hi": "वायरस का कोई सीधा रासायनिक इलाज नहीं है; संक्रमित पौधे उखाड़ें और सफेद मक्खी के लिए पीले चिपचिपे जाल व नीम तेल (3 मिली/लीटर) का उपयोग करें।",
+        "mr": "विषाणूवर थेट रासायनिक उपचार नाही; बाधित रोपे उपटून टाका आणि पांढऱ्या माशीसाठी पिवळे चिकट सापळे व कडुलिंबाचे तेल (3 मिली/लिटर) वापरा."
+      }
+    },
+    "tomato_bacterial_spot": {
+      "treatment_id": "trt_tomato_bacterial_spot",
+      "crop_id": "tomato",
+      "disease_label": "tomato_bacterial_spot",
+      "display_name": "Tomato Bacterial Spot (Xanthomonas spp.)",
+      "category": "bacterial",
+      "chemical_active": "Copper Oxychloride 50% WP + Streptocycline",
+      "dosage": "2.5 g/L Copper Oxychloride + 0.1 g/L Streptocycline",
+      "phi_days": 7,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Avoid working in fields when foliage is wet",
+        "Use drip instead of sprinkler irrigation"
+      ],
+      "localized_summary": {
+        "en": "Switch to dry-foliage handling and apply Copper Oxychloride (2.5 g/L) as per KVK advice.",
+        "kn": "ಎಲೆಗಳು ಒದ್ದೆಯಾಗಿರುವಾಗ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ತಾಮ್ರದ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "पत्तियां गीली होने पर खेत में कार्य न करें और केवीके सलाह अनुसार कॉपर ऑक्सीक्लोराइड (2.5 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "पाने ओलसर असताना शेतात काम टाळा आणि केव्हीके सल्ल्यानुसार कॉपर ऑक्सिक्लोराइड (2.5 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "onion_purple_blotch": {
+      "treatment_id": "trt_onion_purple_blotch",
+      "crop_id": "onion",
+      "disease_label": "onion_purple_blotch",
+      "display_name": "Onion Purple Blotch (Alternaria porri)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Tebuconazole 25.9% EC",
+      "dosage": "2.5 g/L (Mancozeb) or 1.0 mL/L (Tebuconazole) with sticking agent",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Use raised beds for drainage",
+        "Control onion thrips simultaneously as feeding wounds accelerate blotch"
+      ],
+      "localized_summary": {
+        "en": "Ensure bed drainage and spray Mancozeb (2.5 g/L) with sticker when dry; manage thrips simultaneously.",
+        "kn": "ಮಡಿಗಳಲ್ಲಿ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ ಮತ್ತು ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಮ್ಯಾಂಕೋಜೆಬ್ (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "मेड़ों से जल निकासी सुनिश्चित करें और सूखे मौसम में स्टिकर के साथ मैन्कोजेब (2.5 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "वाफ्यातून पाण्याचा निचरा करा आणि कोरड्या हवामानात स्टिकरसह मॅन्कोझेब (2.5 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "onion_stemphylium_blight": {
+      "treatment_id": "trt_onion_stemphylium_blight",
+      "crop_id": "onion",
+      "disease_label": "onion_stemphylium_blight",
+      "display_name": "Onion Stemphylium Blight (Stemphylium vesicarium)",
+      "category": "fungal",
+      "chemical_active": "Propiconazole 25% EC or Azoxystrobin + Difenoconazole",
+      "dosage": "1.0 mL/L water",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Avoid excessive nitrogen fertilization",
+        "Rotate with non-allium crops"
+      ],
+      "localized_summary": {
+        "en": "Avoid excess nitrogen and apply Propiconazole 25% EC (1 mL/L) on a rain-free day.",
+        "kn": "ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ಗೊಬ್ಬರ ತಪ್ಪಿಸಿ ಮತ್ತು ಮಳೆ ಇಲ್ಲದ ದಿನ ಪ್ರೊಪಿಕೊನಜೋಲ್ (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अधिक नाइट्रोजन से बचें और वर्षा रहित दिन प्रोपिकोनाजोल 25% EC (1 मिली/लीटर) का छिड़काव करें।",
+        "mr": "अतिरिक्त नत्र टाळा आणि पाऊस नसलेल्या दिवशी प्रोपिकोनाझोल 25% EC (1 मिली/लिटर) फवारणी करा."
+      }
+    },
+    "onion_thrips_damage": {
+      "treatment_id": "trt_onion_thrips_damage",
+      "crop_id": "onion",
+      "disease_label": "onion_thrips_damage",
+      "display_name": "Onion Thrips (Thrips tabaci)",
+      "category": "pest",
+      "chemical_active": "Fipronil 5% SC or Spinosad 45% SC",
+      "dosage": "1.5 mL/L (Fipronil) or 0.4 mL/L (Spinosad)",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Install blue sticky traps (15 per acre)",
+        "Use sprinkler irrigation briefly if feasible to wash down thrips"
+      ],
+      "localized_summary": {
+        "en": "Place blue sticky traps and spray Fipronil 5% SC (1.5 mL/L) or Spinosad (0.4 mL/L) in calm dry weather.",
+        "kn": "ನೀಲಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ ಮತ್ತು ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಫಿಪ್ರೋನಿಲ್ 5% SC (1.5 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "नीले चिपचिपे जाल लगाएं और शांत सूखे मौसम में फिप्रोनिल 5% SC (1.5 मिली/लीटर) का छिड़काव करें।",
+        "mr": "निळे चिकट सापळे लावा आणि शांत कोरड्या हवामानात फिप्रोनिल 5% SC (1.5 मिली/लिटर) फवारणी करा."
+      }
+    },
+    "chilli_leaf_curl": {
+      "treatment_id": "trt_chilli_leaf_curl",
+      "crop_id": "green_chilli",
+      "disease_label": "chilli_leaf_curl",
+      "display_name": "Chilli Leaf Curl Complex (Mites / Thrips / Virus)",
+      "category": "viral",
+      "chemical_active": "Spiromesifen 22.9% SC (for mites) or Diafenthiuron 50% WP (for vectors)",
+      "dosage": "1.0 mL/L (Spiromesifen) or 1.2 g/L (Diafenthiuron)",
+      "phi_days": 10,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Uproot severely curled viral plants",
+        "Plant 2 border rows of maize/sorghum as barrier crop"
+      ],
+      "localized_summary": {
+        "en": "Uproot viral plants and manage mite/thrips vectors with Spiromesifen (1 mL/L) under KVK guidance.",
+        "kn": "ವೈರಸ್ ಪೀಡಿತ ಗಿಡಗಳನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ನುಸಿ/ಥ್ರಿಪ್ಸ್ ನಿಯಂತ್ರಣಕ್ಕೆ ಸ್ಪೈರೋಮೆಸಿಫೆನ್ (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "विषाणु ग्रस्त पौधे उखाड़ें और माइट/थ्रिप्स नियंत्रण हेतु केवीके मार्गदर्शन में स्पाइरोमेसिफेन (1 मिली/लीटर) छिड़कें।",
+        "mr": "विषाणूग्रस्त रोपे उपटून टाका आणि कोळी/फुलकिडे नियंत्रणासाठी केव्हीके मार्गदर्शनाखाली स्पायरोमेसिफेन (1 मिली/लिटर) फवारा."
+      }
+    },
+    "chilli_anthracnose": {
+      "treatment_id": "trt_chilli_anthracnose",
+      "crop_id": "green_chilli",
+      "disease_label": "chilli_anthracnose",
+      "display_name": "Chilli Anthracnose / Dieback (Colletotrichum capsici)",
+      "category": "fungal",
+      "chemical_active": "Azoxystrobin 23% SC or Carbendazim + Mancozeb",
+      "dosage": "1.0 mL/L (Azoxystrobin) or 2.0 g/L (Carbendazim + Mancozeb)",
+      "phi_days": 10,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Collect and destroy infected fruits and dead twigs",
+        "Avoid excess humidity and dense planting"
+      ],
+      "localized_summary": {
+        "en": "Remove infected pods/twigs and spray Azoxystrobin (1 mL/L) on a dry day (10-day PHI).",
+        "kn": "ಸೋಂಕಿತ ಕಾಯಿ ಮತ್ತು ಒಣಗಿದ ರೆಂಬೆಗಳನ್ನು ತೆಗೆದು ಅಜೋಕ್ಸಿಸ್ಟ್ರೋಬಿನ್ (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "संक्रमित फल व टहनियां हटाएं और सूखे दिन एज़ोक्सीस्ट्रोबिन (1 मिली/लीटर) का छिड़काव करें।",
+        "mr": "संक्रमित मिरच्या व फांद्या काढून कोरड्या दिवशी अ‍ॅझोक्सिस्ट्रोबिन (1 मिली/लिटर) फवारणी करा."
+      }
+    },
+    "chilli_powdery_mildew": {
+      "treatment_id": "trt_chilli_powdery_mildew",
+      "crop_id": "green_chilli",
+      "disease_label": "chilli_powdery_mildew",
+      "display_name": "Chilli Powdery Mildew (Leveillula taurica)",
+      "category": "fungal",
+      "chemical_active": "Wettable Sulphur 80% WP or Myclobutanil 10% WP",
+      "dosage": "2.0 g/L (Wettable Sulphur) or 0.5 g/L (Myclobutanil)",
+      "phi_days": 7,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Spray lower leaf surfaces thoroughly during cooler morning/evening hours",
+        "Avoid spraying Sulphur above 35 C"
+      ],
+      "localized_summary": {
+        "en": "Spray Wettable Sulphur 80% WP (2 g/L) on leaf undersides in cool dry hours.",
+        "kn": "ತಂಪಾದ ಒಣ ಸಮಯದಲ್ಲಿ ಎಲೆಗಳ ಕೆಳಭಾಗಕ್ಕೆ ನೀರಿನಲ್ಲಿ ಕರಗುವ ಗಂಧಕ 80% WP (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "ठंडे सूखे समय में पत्तियों की निचली सतह पर घुलनशील गंधक 80% WP (2 ग्राम/लीटर) छिड़कें।",
+        "mr": "थंड कोरड्या वेळेत पानांच्या खालच्या बाजूला विद्राव्य गंधक 80% WP (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "potato_early_blight": {
+      "treatment_id": "trt_potato_early_blight",
+      "crop_id": "potato",
+      "disease_label": "potato_early_blight",
+      "display_name": "Potato Early Blight (Alternaria solani)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Chlorothalonil 75% WP",
+      "dosage": "2.0 g/L water",
+      "phi_days": 7,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Maintain balanced potassium nutrition",
+        "Remove haulms cleanly before harvest"
+      ],
+      "localized_summary": {
+        "en": "Maintain balanced K nutrition and spray Mancozeb 75% WP (2 g/L) when foliage is dry.",
+        "kn": "ಸಮತೋಲಿತ ಪೊಟ್ಯಾಷ್ ಪೋಷಣೆ ನೀಡಿ ಮತ್ತು ಒಣ ಎಲೆಗಳ ಮೇಲೆ ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "संतुलित पोटाश पोषण दें और सूखी पत्तियों पर मैन्कोजेब 75% WP (2 ग्राम/लीटर) छिड़कें।",
+        "mr": "संतुलित पालाश पोषण द्या आणि कोरड्या पानांवर मॅन्कोझेब 75% WP (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "potato_late_blight": {
+      "treatment_id": "trt_potato_late_blight",
+      "crop_id": "potato",
+      "disease_label": "potato_late_blight",
+      "display_name": "Potato Late Blight (Phytophthora infestans)",
+      "category": "fungal",
+      "chemical_active": "Cymoxanil 8% + Mancozeb 64% WP or Dimethomorph + Mancozeb",
+      "dosage": "2.5 g/L water",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Earth up ridges properly to protect tubers",
+        "Destroy infected volunteer tubers"
+      ],
+      "localized_summary": {
+        "en": "Earth up ridges to shield tubers and apply Cymoxanil + Mancozeb (2.5 g/L) in dry weather.",
+        "kn": "ಗೆಡ್ಡೆಗಳ ರಕ್ಷಣೆಗೆ ಮಣ್ಣು ಏರಿಸಿ ಮತ್ತು ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಸೈಮೋಕ್ಸಾನಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "कंदों को बचाने के लिए मिट्टी चढ़ाएं और सूखे मौसम में साइमोक्सैनिल + मैन्कोजेब (2.5 ग्राम/लीटर) छिड़कें।",
+        "mr": "कंद सुरक्षित ठेवण्यासाठी माती लावा आणि कोरड्या हवामानात सायमोक्सॅनिल + मॅन्कोझेब (2.5 ग्रॅम/लिटर) फवारा."
+      }
+    },
+    "potato_scab": {
+      "treatment_id": "trt_potato_scab",
+      "crop_id": "potato",
+      "disease_label": "potato_scab",
+      "display_name": "Potato Common Scab (Streptomyces scabies)",
+      "category": "bacterial",
+      "chemical_active": "Boric acid tuber dip (pre-planting) / Maintain soil moisture during tuberization",
+      "dosage": "Pre-plant seed treatment only (3% Boric acid dip); no foliar spray effective post-emergence",
+      "phi_days": 0,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Keep soil uniformly moist during tuber initiation (4-6 weeks after planting)",
+        "Avoid excess lime or fresh manure; target soil pH 5.5-6.0",
+        "Rotate out of potato for 2-3 seasons"
+      ],
+      "localized_summary": {
+        "en": "Foliar sprays do not cure scab; maintain uniform soil moisture during tuberization, keep pH below 6.2, and use disease-free seed next season.",
+        "kn": "ಎಲೆ ಸಿಂಪಡಣೆ ಸ್ಕ್ಯಾಬ್‌ಗೆ ಪರಿಣಾಮಕಾರಿಯಲ್ಲ; ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಸಮಯದಲ್ಲಿ ಸಮಾನ ತೇವಾಂಶ ಕಾಪಾಡಿ ಮತ್ತು ಮುಂದಿನ ಹಂಗಾಮಿಗೆ ರೋಗಮುಕ್ತ ಬೀಜ ಬಳಸಿ.",
+        "hi": "पर्णीय छिड़काव से स्कैब ठीक नहीं होता; कंद बनते समय समान नमी बनाए रखें और अगले मौसम में रोगमुक्त बीज उपयोग करें।",
+        "mr": "फवारणीने खवडा बरा होत नाही; कंद तयार होताना समान ओलावा ठेवा आणि पुढच्या हंगामात रोगमुक्त बियाणे वापरा."
+      }
+    },
+    "paddy_blast": {
+      "treatment_id": "trt_paddy_blast",
+      "crop_id": "paddy",
+      "disease_label": "paddy_blast",
+      "display_name": "Paddy Blast (Magnaporthe oryzae)",
+      "category": "fungal",
+      "chemical_active": "Tricyclazole 75% WP or Isoprothiolane 40% EC",
+      "dosage": "0.6 g/L (Tricyclazole) or 1.5 mL/L (Isoprothiolane)",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Split nitrogen top-dressing; avoid excess urea",
+        "Keep bunds weed-free"
+      ],
+      "localized_summary": {
+        "en": "Avoid excess urea and spray Tricyclazole 75% WP (0.6 g/L) on a dry day (21-day PHI).",
+        "kn": "ಹೆಚ್ಚುವರಿ ಯೂರಿಯಾ ತಪ್ಪಿಸಿ ಮತ್ತು ಮಳೆ ಇಲ್ಲದ ದಿನ ಟ್ರೈಸೈಕ್ಲಜೋಲ್ 75% WP (0.6 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अधिक यूरिया से बचें और सूखे दिन ट्राईसाइक्लाज़ोल 75% WP (0.6 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "अतिरिक्त युरिया टाळा आणि कोरड्या दिवशी ट्रायसायक्लाझोल 75% WP (0.6 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "paddy_bacterial_leaf_blight": {
+      "treatment_id": "trt_paddy_bacterial_leaf_blight",
+      "crop_id": "paddy",
+      "disease_label": "paddy_bacterial_leaf_blight",
+      "display_name": "Paddy Bacterial Leaf Blight (Xanthomonas oryzae)",
+      "category": "bacterial",
+      "chemical_active": "Copper Hydroxide / Copper Oxychloride (drain standing water)",
+      "dosage": "2.0 g/L Copper Oxychloride (avoid spreading via irrigation overflow)",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Drain standing water temporarily and skip nitrogen top-dressing",
+        "Prevent field-to-field irrigation water flow"
+      ],
+      "localized_summary": {
+        "en": "Drain standing water temporarily, pause urea application, and consult KVK before Copper spray.",
+        "kn": "ಗದ್ದೆಯಲ್ಲಿ ನಿಂತ ನೀರನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಬಸಿದುಹಾಕಿ, ಯೂರಿಯಾ ನಿಲ್ಲಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "खेत से खड़ा पानी अस्थायी रूप से निकालें, यूरिया रोकें और कॉपर छिड़काव से पहले केवीके से सलाह लें।",
+        "mr": "शेतातील साचलेले पाणी तात्पुरते काढून टाका, युरिया थांबवा आणि कॉपर फवारणीपूर्वी केव्हीके सल्ला घ्या."
+      }
+    },
+    "paddy_brown_spot": {
+      "treatment_id": "trt_paddy_brown_spot",
+      "crop_id": "paddy",
+      "disease_label": "paddy_brown_spot",
+      "display_name": "Paddy Brown Spot (Bipolaris oryzae)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Propiconazole 25% EC + Potassium/Zinc correction",
+      "dosage": "2.0 g/L (Mancozeb) or 1.0 mL/L (Propiconazole)",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Correct soil potassium and zinc deficiencies",
+        "Treat seed with Pseudomonas fluorescens before next sowing"
+      ],
+      "localized_summary": {
+        "en": "Correct K/Zn deficiency and spray Mancozeb (2 g/L) or Propiconazole (1 mL/L) on a dry day.",
+        "kn": "ಪೊಟ್ಯಾಷ್/ಜಿಂಕ್ ಕೊರತೆ ಸರಿಪಡಿಸಿ ಮತ್ತು ಮಳೆ ಇಲ್ಲದ ದಿನ ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "पोटाश/जिंक की कमी दूर करें और सूखे दिन मैन्कोजेब (2 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "पालाश/झिंक कमतरता दूर करा आणि कोरड्या दिवशी मॅन्कोझेब (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "maize_turcicum_leaf_blight": {
+      "treatment_id": "trt_maize_turcicum_leaf_blight",
+      "crop_id": "maize",
+      "disease_label": "maize_turcicum_leaf_blight",
+      "display_name": "Maize Turcicum Leaf Blight (Exserohilum turcicum)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Azoxystrobin + Tebuconazole",
+      "dosage": "2.5 g/L (Mancozeb) or 1.0 mL/L (Azoxystrobin + Tebuconazole)",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Deep plough crop residues after harvest",
+        "Use tolerant maize hybrids"
+      ],
+      "localized_summary": {
+        "en": "Apply Mancozeb 75% WP (2.5 g/L) on dry foliage and incorporate crop residues post-harvest.",
+        "kn": "ಒಣ ಎಲೆಗಳ ಮೇಲೆ ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ ಮತ್ತು ಕಟಾವಿನ ನಂತರ ಅವಶೇಷಗಳನ್ನು ಮಣ್ಣಲ್ಲಿ ಬೆರೆಸಿ.",
+        "hi": "सूखी पत्तियों पर मैन्कोजेब 75% WP (2.5 ग्राम/लीटर) छिड़कें और कटाई के बाद अवशेष नष्ट करें।",
+        "mr": "कोरड्या पानांवर मॅन्कोझेब 75% WP (2.5 ग्रॅम/लिटर) फवारा आणि काढणीनंतर पिकाचे अवशेष गाडून टाका."
+      }
+    },
+    "maize_fall_armyworm": {
+      "treatment_id": "trt_maize_fall_armyworm",
+      "crop_id": "maize",
+      "disease_label": "maize_fall_armyworm",
+      "display_name": "Maize Fall Armyworm (Spodoptera frugiperda)",
+      "category": "pest",
+      "chemical_active": "Emamectin Benzoate 5% SG or Spinetoram 11.7% SC (whorl directed)",
+      "dosage": "0.4 g/L (Emamectin Benzoate) or 0.5 mL/L (Spinetoram) into leaf whorls",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Apply dry sand + lime (9:1) or Metarhizium anisopliae into whorls at early infestation",
+        "Install pheromone traps (5 per acre)"
+      ],
+      "localized_summary": {
+        "en": "Direct Emamectin Benzoate (0.4 g/L) into the leaf whorl in dry weather; install 5 pheromone traps/acre.",
+        "kn": "ಒಣ ವಾತಾವರಣದಲ್ಲಿ ಗರಿ ಸುಳಿಯ ಒಳಗೆ ಎಮಾಮೆಕ್ಟಿನ್ ಬೆಂಜೋಯೇಟ್ (0.4 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ; ಎಕರೆಗೆ 5 ಫೆರೋಮೋನ್ ಬಲೆ ಹಾಕಿ.",
+        "hi": "सूखे मौसम में पत्तों के गोभे में इमामेक्टिन बेंजोएट (0.4 ग्राम/लीटर) छिड़कें; 5 फेरोमोन ट्रैप/एकड़ लगाएं।",
+        "mr": "कोरड्या हवामानात पोंग्यामध्ये इमामेक्टिन बेंझोएट (0.4 ग्रॅम/लिटर) फवारणी करा; एकरी 5 कामगंध सापळे लावा."
+      }
+    },
+    "maize_common_rust": {
+      "treatment_id": "trt_maize_common_rust",
+      "crop_id": "maize",
+      "disease_label": "maize_common_rust",
+      "display_name": "Maize Common Rust (Puccinia sorghi)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Propiconazole 25% EC",
+      "dosage": "2.0 g/L (Mancozeb) or 1.0 mL/L (Propiconazole)",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Monitor early at knee-high stage",
+        "Plant resistant hybrids in humid regions"
+      ],
+      "localized_summary": {
+        "en": "Spray Mancozeb (2 g/L) or Propiconazole (1 mL/L) on a dry day if pustules spread above lower leaves.",
+        "kn": "ಕೆಳ ಎಲೆಗಳಿಗಿಂತ ಮೇಲ್ಭಾಗಕ್ಕೆ ತುಕ್ಕು ಹರಡಿದರೆ ಮಳೆ ಇಲ್ಲದ ದಿನ ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "यदि रतुआ निचली पत्तियों से ऊपर फैले तो सूखे दिन मैन्कोजेब (2 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "तांबेरा वरच्या पानांवर पसरल्यास कोरड्या दिवशी मॅन्कोझेब (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "cotton_bacterial_blight": {
+      "treatment_id": "trt_cotton_bacterial_blight",
+      "crop_id": "cotton",
+      "disease_label": "cotton_bacterial_blight",
+      "display_name": "Cotton Bacterial Blight / Angular Leaf Spot",
+      "category": "bacterial",
+      "chemical_active": "Copper Oxychloride 50% WP",
+      "dosage": "2.5 g/L water (consult KVK for bactericide pairing)",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Avoid excess nitrogen fertilization",
+        "Use acid-delinted certified seed next season"
+      ],
+      "localized_summary": {
+        "en": "Avoid excess nitrogen and apply Copper Oxychloride (2.5 g/L) on dry foliage per KVK guidance.",
+        "kn": "ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ತಾಮ್ರದ ಆಕ್ಸಿಕ್ಲೋರೈಡ್ (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अधिक नाइट्रोजन से बचें और केवीके सलाह अनुसार कॉपर ऑक्सीक्लोराइड (2.5 ग्राम/लीटर) छिड़कें।",
+        "mr": "अतिरिक्त नत्र टाळा आणि केव्हीके सल्ल्यानुसार कॉपर ऑक्सिक्लोराइड (2.5 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "cotton_leaf_curl": {
+      "treatment_id": "trt_cotton_leaf_curl",
+      "crop_id": "cotton",
+      "disease_label": "cotton_leaf_curl",
+      "display_name": "Cotton Leaf Curl Virus (CLCuV)",
+      "category": "viral",
+      "chemical_active": "None for virus; whitefly vector control via Flonicamid 50% WG or Diafenthiuron",
+      "dosage": "0.3 g/L (Flonicamid) for whitefly vector only",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Rogue and destroy infected plants",
+        "Remove weed hosts along field bunds"
+      ],
+      "localized_summary": {
+        "en": "No cure for leaf curl virus; remove infected plants and control whitefly vectors with Flonicamid (0.3 g/L) on dry days.",
+        "kn": "ವೈರಸ್‌ಗೆ ನೇರ ಚಿಕಿತ್ಸೆ ಇಲ್ಲ; ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ತೆಗೆದು ಬಿಳಿನೊಣ ನಿಯಂತ್ರಣಕ್ಕೆ ಫ್ಲೋನಿಕಾಮಿಡ್ (0.3 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "लीफ कर्ल वायरस का सीधा इलाज नहीं है; संक्रमित पौधे हटाएं और सफेद मक्खी हेतु फ्लोनिकामिड (0.3 ग्राम/लीटर) छिड़कें।",
+        "mr": "लीफ कर्ल विषाणूवर थेट उपचार नाही; बाधित झाडे काढून पांढऱ्या माशीसाठी फ्लोनिकामिड (0.3 ग्रॅम/लिटर) फवारा."
+      }
+    },
+    "cotton_pink_bollworm": {
+      "treatment_id": "trt_cotton_pink_bollworm",
+      "crop_id": "cotton",
+      "disease_label": "cotton_pink_bollworm",
+      "display_name": "Cotton Pink Bollworm (Pectinophora gossypiella)",
+      "category": "pest",
+      "chemical_active": "Profenofos 50% EC or Chlorantraniliprole 18.5% SC (only above ETL)",
+      "dosage": "2.0 mL/L (Profenofos) or 0.3 mL/L (Chlorantraniliprole)",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Install pheromone traps (8 per acre) and destroy rosette flowers",
+        "Terminate crop cleanly without ratooning"
+      ],
+      "localized_summary": {
+        "en": "Destroy rosette flowers, monitor pheromone traps, and spray Profenofos (2 mL/L) only if above ETL.",
+        "kn": "ರೋಸೆಟ್ ಹೂವುಗಳನ್ನು ನಾಶಪಡಿಸಿ, ಫೆರೋಮೋನ್ ಬಲೆ ಬಳಸಿ ಮತ್ತು ಆರ್ಥಿಕ ಹಾನಿ ಮಿತಿ ದಾಟಿದರೆ ಮಾತ್ರ ಪ್ರೊಫೆನೋಫಾಸ್ (2 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "रोसेट फूल नष्ट करें, फेरोमोन ट्रैप की निगरानी करें और आर्थिक सीमा से ऊपर होने पर ही प्रोफेनोफोस (2 मिली/लीटर) छिड़कें।",
+        "mr": "डोमकळ्या नष्ट करा, कामगंध सापळे तपासा आणि आर्थिक नुकसान पातळी ओलांडल्यास प्रोफेनोफॉस (2 मिली/लिटर) फवारा."
+      }
+    },
+    "banana_sigatoka": {
+      "treatment_id": "trt_banana_sigatoka",
+      "crop_id": "banana",
+      "disease_label": "banana_sigatoka",
+      "display_name": "Banana Yellow/Black Sigatoka (Pseudocercospora spp.)",
+      "category": "fungal",
+      "chemical_active": "Propiconazole 25% EC or Carbendazim + Mancozeb with mineral oil/sticker",
+      "dosage": "1.0 mL/L (Propiconazole) + 2.0 mL/L sticking oil",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Prune and burn severely spotted older leaves",
+        "Ensure good field drainage and remove excess suckers"
+      ],
+      "localized_summary": {
+        "en": "Prune severely infected leaves and spray Propiconazole 25% EC (1 mL/L) with sticker on a dry day.",
+        "kn": "ತೀವ್ರವಾಗಿ ಸೋಂಕಿತ ಹಳೆಯ ಎಲೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಸುಟ್ಟುಹಾಕಿ ಮತ್ತು ಒಣ ದಿನ ಪ್ರೊಪಿಕೊನಜೋಲ್ (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अत्यधिक संक्रमित पुरानी पत्तियां काटकर जलाएं और सूखे दिन स्टिकर सहित प्रोपिकोनाजोल (1 मिली/लीटर) छिड़कें।",
+        "mr": "अतिसंक्रमित जुनी पाने कापून जाळा आणि कोरड्या दिवशी स्टिकरसह प्रोपिकोनाझोल (1 मिली/लिटर) फवारणी करा."
+      }
+    },
+    "banana_panama_wilt": {
+      "treatment_id": "trt_banana_panama_wilt",
+      "crop_id": "banana",
+      "disease_label": "banana_panama_wilt",
+      "display_name": "Banana Panama / Fusarium Wilt",
+      "category": "fungal",
+      "chemical_active": "Soil drench adjacent healthy mats with Carbendazim 50% WP + Trichoderma viride",
+      "dosage": "2.0 g/L Carbendazim drench around neighboring healthy plants only",
+      "phi_days": 30,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Uproot and destroy wilted plants immediately; do not replant infected pits",
+        "Sanitize tools and avoid spreading soil/water from infected zones",
+        "Apply Trichoderma-enriched FYM around healthy mats"
+      ],
+      "localized_summary": {
+        "en": "Uproot wilted plants (no foliar cure); isolate water flow and drench neighboring healthy mats with Carbendazim (2 g/L) per KVK advice.",
+        "kn": "ಸೊರಗಿದ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ನಾಶಪಡಿಸಿ; ಪಕ್ಕದ ಆರೋಗ್ಯಕರ ಬುಡಗಳಿಗೆ ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಕಾರ್ಬೆಂಡಾಜಿಮ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸುರಿಯಿರಿ.",
+        "hi": "मुरझाए पौधे तुरंत उखाड़ें (पर्णीय इलाज नहीं है); पास के स्वस्थ पौधों की जड़ों में केवीके सलाह अनुसार कार्बेन्डाजिम (2 ग्राम/लीटर) डालें।",
+        "mr": "मर झालेली झाडे तात्काळ उपटून नष्ट करा; शेजारील निरोगी बुंध्याशी केव्हीके सल्ल्यानुसार कार्बेन्डाझिम (2 ग्रॅम/लिटर) द्रावण ओता."
+      }
+    },
+    "banana_bunchy_top": {
+      "treatment_id": "trt_banana_bunchy_top",
+      "crop_id": "banana",
+      "disease_label": "banana_bunchy_top",
+      "display_name": "Banana Bunchy Top Virus (BBTV)",
+      "category": "viral",
+      "chemical_active": "None for virus; aphid vector spray (Imidacloprid 17.8% SL) BEFORE uprooting",
+      "dosage": "0.3 mL/L Imidacloprid on infected clump to kill aphids prior to uprooting",
+      "phi_days": 30,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Spray insecticide on infected clump first so aphids do not disperse, then uproot entire mat including rhizome",
+        "Use certified tissue-culture plantlets only"
+      ],
+      "localized_summary": {
+        "en": "No cure for BBTV; spray Imidacloprid (0.3 mL/L) on the clump to stop aphids before uprooting and destroying the entire rhizome.",
+        "kn": "ಬಂಚಿ ಟಾಪ್ ವೈರಸ್‌ಗೆ ಚಿಕಿತ್ಸೆ ಇಲ್ಲ; ಹೇನು ಹರಡದಂತೆ ಇಮಿಡಾಕ್ಲೋಪ್ರಿಡ್ (0.3 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿದ ನಂತರವೇ ಗಿಡವನ್ನು ಗಡ್ಡೆ ಸಹಿತ ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+        "hi": "बंची टॉप वायरस का इलाज नहीं है; एफिड रोकने हेतु इमिडाक्लोप्रिड (0.3 मिली/लीटर) छिड़कने के बाद ही जड़ सहित पौधा उखाड़कर नष्ट करें।",
+        "mr": "बंची टॉप विषाणूवर उपचार नाही; मावा पसरू नये म्हणून इमिडाक्लोप्रिड (0.3 मिली/लिटर) फवारल्यानंतरच संपूर्ण खोडासह झाड उपटून नष्ट करा."
+      }
+    },
+    "turmeric_leaf_blotch": {
+      "treatment_id": "trt_turmeric_leaf_blotch",
+      "crop_id": "turmeric",
+      "disease_label": "turmeric_leaf_blotch",
+      "display_name": "Turmeric Leaf Blotch (Taphrina maculans)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Propiconazole 25% EC",
+      "dosage": "2.5 g/L (Mancozeb) or 1.0 mL/L (Propiconazole)",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Collect and burn fallen spotted leaves",
+        "Provide partial shade / balanced moisture"
+      ],
+      "localized_summary": {
+        "en": "Remove badly blotched leaves and spray Mancozeb 75% WP (2.5 g/L) on a dry day.",
+        "kn": "ತೀವ್ರ ಬಾಧಿತ ಎಲೆಗಳನ್ನು ತೆಗೆದು ಮಳೆ ಇಲ್ಲದ ದಿನ ಮ್ಯಾಂಕೋಜೆಬ್ 75% WP (2.5 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अधिक प्रभावित पत्तियां हटाएं और सूखे दिन मैन्कोजेब 75% WP (2.5 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "अतिबाधित पाने काढून टाका आणि कोरड्या दिवशी मॅन्कोझेब 75% WP (2.5 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "turmeric_leaf_spot": {
+      "treatment_id": "trt_turmeric_leaf_spot",
+      "crop_id": "turmeric",
+      "disease_label": "turmeric_leaf_spot",
+      "display_name": "Turmeric Leaf Spot (Colletotrichum capsici)",
+      "category": "fungal",
+      "chemical_active": "Carbendazim + Mancozeb or Azoxystrobin 23% SC",
+      "dosage": "2.0 g/L (Carbendazim + Mancozeb) or 1.0 mL/L (Azoxystrobin)",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Ensure raised-bed drainage",
+        "Treat seed rhizomes before next planting"
+      ],
+      "localized_summary": {
+        "en": "Maintain raised-bed drainage and spray Carbendazim + Mancozeb (2 g/L) when dry.",
+        "kn": "ಮಡಿಗಳಲ್ಲಿ ನೀರು ಬಸಿದುಹೋಗುವಂತೆ ಮಾಡಿ ಮತ್ತು ಒಣ ದಿನ ಕಾರ್ಬೆಂಡಾಜಿಮ್ + ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "उठी हुई मेड़ों से जल निकासी रखें और सूखे दिन कार्बेन्डाजिम + मैन्कोजेब (2 ग्राम/लीटर) छिड़कें।",
+        "mr": "गादीवाफ्यात पाण्याचा निचरा ठेवा आणि कोरड्या दिवशी कार्बेन्डाझिम + मॅन्कोझेब (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "turmeric_rhizome_rot": {
+      "treatment_id": "trt_turmeric_rhizome_rot",
+      "crop_id": "turmeric",
+      "disease_label": "turmeric_rhizome_rot",
+      "display_name": "Turmeric Rhizome Rot (Pythium spp.)",
+      "category": "fungal",
+      "chemical_active": "Soil drench with Metalaxyl-M + Mancozeb or Copper Oxychloride",
+      "dosage": "2.0 g/L (Metalaxyl-M + Mancozeb) or 3.0 g/L (Copper Oxychloride) root-zone drench",
+      "phi_days": 30,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Open drainage trenches immediately to stop waterlogging",
+        "Apply Trichoderma viride enriched neem cake / FYM",
+        "Remove and destroy rotting clumps away from field"
+      ],
+      "localized_summary": {
+        "en": "Drain standing water immediately, remove rotting clumps, and drench healthy root zones with Metalaxyl + Mancozeb (2 g/L).",
+        "kn": "ತಕ್ಷಣ ನೀರು ಬಸಿದುಹಾಕಿ, ಕೊಳೆತ ಗಿಡಗಳನ್ನು ತೆಗೆಯಿರಿ ಮತ್ತು ಆರೋಗ್ಯಕರ ಬುಡಗಳಿಗೆ ಮೆಟಾಲಾಕ್ಸಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸುರಿಯಿರಿ.",
+        "hi": "तुरंत जल निकासी करें, सड़ने वाले पौधे हटाएं और स्वस्थ जड़ों में मेटालैक्सिल + मैन्कोजेब (2 ग्राम/लीटर) डालें।",
+        "mr": "तात्काळ पाण्याचा निचरा करा, कुजलेले कंद काढा आणि निरोगी बुंध्याशी मेटालॅक्सिल + मॅन्कोझेब (2 ग्रॅम/लिटर) ओता."
+      }
+    },
+    "wheat_yellow_rust": {
+      "treatment_id": "trt_wheat_yellow_rust",
+      "crop_id": "wheat",
+      "disease_label": "wheat_yellow_rust",
+      "display_name": "Wheat Yellow / Stripe Rust (Puccinia striiformis)",
+      "category": "fungal",
+      "chemical_active": "Propiconazole 25% EC or Tebuconazole 25.9% EC",
+      "dosage": "1.0 mL/L water (Propiconazole 25% EC)",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Grow resistant varieties such as PBW-725 or DBW-187",
+        "Inspect lower leaves regularly during cool foggy mornings",
+        "Spray isolated infection foci early before spread"
+      ],
+      "localized_summary": {
+        "en": "Check cool-weather foci and spray Propiconazole 25% EC (1 mL/L) on a calm dry day after consulting KVK.",
+        "kn": "ತಂಪು ಹವಾಮಾನದಲ್ಲಿ ಸೋಂಕನ್ನು ಗಮನಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಪ್ರೊಪಿಕೋನಜೋಲ್ 25% EC (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "ठंडे मौसम में शुरुआती धब्बे दिखने पर केवीके सलाह से प्रोपिकोनाज़ोल 25% ईसी (1 मिली/लीटर) का शांत सूखे दिन छिड़काव करें।",
+        "mr": "थंड हवामानात पिवळा तांबेरा दिसताच केव्हीके सल्ल्याने प्रोपिकोनाझोल 25% ईसी (1 मिली/लिटर) कोरड्या दिवशी फवारा."
+      }
+    },
+    "wheat_brown_rust": {
+      "treatment_id": "trt_wheat_brown_rust",
+      "crop_id": "wheat",
+      "disease_label": "wheat_brown_rust",
+      "display_name": "Wheat Brown / Leaf Rust (Puccinia triticina)",
+      "category": "fungal",
+      "chemical_active": "Propiconazole 25% EC or Mancozeb 75% WP",
+      "dosage": "1.0 mL/L (Propiconazole) or 2.0 g/L (Mancozeb)",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Adopt timely sowing to escape late rust buildup",
+        "Avoid excess nitrogen fertilization"
+      ],
+      "localized_summary": {
+        "en": "Avoid excessive nitrogen and apply Propiconazole 25% EC (1 mL/L) under KVK guidance during early leaf pustules.",
+        "kn": "ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಪ್ರೊಪಿಕೋನಜೋಲ್ 25% EC (1 ಮಿ.ಲೀ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "अधिक यूरिया से बचें और शुरुआती लक्षण दिखने पर केवीके सलाह अनुसार प्रोपिकोनाज़ोल 25% ईसी (1 मिली/लीटर) छिड़कें।",
+        "mr": "अतिरिक्त नत्र टाळा आणि केव्हीके सल्ल्याने प्रोपिकोनाझोल 25% ईसी (1 मिली/लिटर) फवारणी करा."
+      }
+    },
+    "wheat_loose_smut": {
+      "treatment_id": "trt_wheat_loose_smut",
+      "crop_id": "wheat",
+      "disease_label": "wheat_loose_smut",
+      "display_name": "Wheat Loose Smut (Ustilago segetum tritici)",
+      "category": "fungal",
+      "chemical_active": "Seed treatment before next sowing only (Carboxin + Thiram or Tebuconazole 2% DS)",
+      "dosage": "2.0 g/kg seed (pre-sowing only; no standing crop spray)",
+      "phi_days": 60,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Cover smutted earheads gently with a paper bag and destroy away from field",
+        "Never save seed from smut-affected fields without KVK seed treatment"
+      ],
+      "localized_summary": {
+        "en": "No foliar spray works for loose smut; bag and remove black smutted heads carefully and treat next season's seed via KVK.",
+        "kn": "ಲೂಸ್ ಸ್ಮಟ್‌ಗೆ ಎಲೆ ಸಿಂಪಡಣೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ; ಕಪ್ಪು ತೆನೆಗಳನ್ನು ಚೀಲದಲ್ಲಿ ಕಟ್ಟಿ ನಾಶಪಡಿಸಿ.",
+        "hi": "कंडुआ रोग में खड़ी फसल पर छिड़काव असर नहीं करता; काली बालियों को थैली में ढककर नष्ट करें और अगले मौसम में बीजोपचार करें।",
+        "mr": "काणी रोगावर फवारणी उपयोगी नाही; काळी कणसे पिशवीत झाकून नष्ट करा आणि पुढील हंगामात बीजप्रक्रिया करा."
+      }
+    },
+    "wheat_karnal_bunt": {
+      "treatment_id": "trt_wheat_karnal_bunt",
+      "crop_id": "wheat",
+      "disease_label": "wheat_karnal_bunt",
+      "display_name": "Wheat Karnal Bunt (Tilletia indica)",
+      "category": "fungal",
+      "chemical_active": "Propiconazole 25% EC at ear-emergence (high-risk seed plots only)",
+      "dosage": "1.0 mL/L water at heading stage under KVK supervision",
+      "phi_days": 28,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Use certified disease-free seed and avoid excess irrigation at flowering",
+        "Rotate wheat after rice with non-host crops where severe"
+      ],
+      "localized_summary": {
+        "en": "Avoid excess moisture during flowering and consult KVK regarding preventive Propiconazole 25% EC at heading.",
+        "kn": "ಹೂವು ಬಿಡುವ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ನೀರು ತಪ್ಪಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "फूल आने के समय अधिक सिंचाई न करें और बाली निकलते समय केवीके से निवारक सलाह लें।",
+        "mr": "फुलोऱ्यात जास्त पाणी टाळा आणि केव्हीके सल्ल्यानुसार प्रतिबंधात्मक उपाय करा."
+      }
+    },
+    "mustard_white_rust": {
+      "treatment_id": "trt_mustard_white_rust",
+      "crop_id": "mustard",
+      "disease_label": "mustard_white_rust",
+      "display_name": "Mustard White Rust (Albugo candida)",
+      "category": "fungal",
+      "chemical_active": "Metalaxyl-M 4% + Mancozeb 64% WP",
+      "dosage": "2.0 g/L water under KVK guidance",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Destroy staghead galls and weed hosts like Bathua",
+        "Practice timely sowing and proper spacing"
+      ],
+      "localized_summary": {
+        "en": "Remove malformed staghead shoots and consult KVK for Metalaxyl + Mancozeb (2 g/L) application on a dry day.",
+        "kn": "ಸೋಂಕಿತ ಕಾಂಡಗಳನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಮೆಟಾಲಾಕ್ಸಿಲ್ + ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಬಳಸಿ.",
+        "hi": "रोगग्रस्त टहनियां हटाएं और केवीके सलाह से मेटालैक्सिल + मैन्कोजेब (2 ग्राम/लीटर) का सूखे दिन छिड़काव करें।",
+        "mr": "बाधित फांद्या काढून टाका आणि केव्हीके सल्ल्याने मेटालॅक्सिल + मॅन्कोझेब (2 ग्रॅम/लिटर) फवारणी करा."
+      }
+    },
+    "mustard_alternaria_blight": {
+      "treatment_id": "trt_mustard_alternaria_blight",
+      "crop_id": "mustard",
+      "disease_label": "mustard_alternaria_blight",
+      "display_name": "Mustard Alternaria Blight (Alternaria brassicae)",
+      "category": "fungal",
+      "chemical_active": "Mancozeb 75% WP or Iprodione",
+      "dosage": "2.0 g/L water (Mancozeb 75% WP)",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Remove infected lower leaves early",
+        "Follow 2-year rotation with non-crucifer crops"
+      ],
+      "localized_summary": {
+        "en": "Remove lower infected leaves and spray Mancozeb 75% WP (2 g/L) per KVK advice when dry.",
+        "kn": "ಕೆಳಗಿನ ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "निचली संक्रमित पत्तियां हटाएं और केवीके सलाह से मैन्कोजेब (2 ग्राम/लीटर) छिड़कें।",
+        "mr": "खालची बाधित पाने काढून केव्हीके सल्ल्याने मॅन्कोझेब (2 ग्रॅम/लिटर) फवारा."
+      }
+    },
+    "mustard_aphid_damage": {
+      "treatment_id": "trt_mustard_aphid_damage",
+      "crop_id": "mustard",
+      "disease_label": "mustard_aphid_damage",
+      "display_name": "Mustard Aphid Infestation (Lipaphis erysimi)",
+      "category": "pest",
+      "chemical_active": "Imidacloprid 17.8% SL or Thiamethoxam 25% WG (only above ETL)",
+      "dosage": "0.3 mL/L (Imidacloprid) after sunset to protect pollinators",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Clip and destroy heavily colonized central twigs early",
+        "Spray only in late afternoon after honeybee foraging stops"
+      ],
+      "localized_summary": {
+        "en": "Clip aphid-covered shoots early; if above threshold, consult KVK for evening-only spray to protect bees.",
+        "kn": "ಹೇನು ಬಾಧಿತ ಕುಡಿಗಳನ್ನು ಕತ್ತರಿಸಿ; ಜೇನುನೊಣಗಳನ್ನು ರಕ್ಷಿಸಲು ಸಂಜೆಯ ವೇಳೆ ಮಾತ್ರ ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಸಿಂಪಡಿಸಿ.",
+        "hi": "माहू वाली टहनियां काटकर हटाएं; अधिक प्रकोप पर मधुमक्खियों की सुरक्षा के लिए केवीके सलाह से केवल शाम को छिड़काव करें।",
+        "mr": "मावा लागलेले शेंडे कापून नष्ट करा; मधमाशांच्या संरक्षणासाठी केव्हीके सल्ल्याने फक्त संध्याकाळी फवारणी करा."
+      }
+    },
+    "bajra_downy_mildew": {
+      "treatment_id": "trt_bajra_downy_mildew",
+      "crop_id": "bajra",
+      "disease_label": "bajra_downy_mildew",
+      "display_name": "Bajra Downy Mildew / Green Ear (Sclerospora graminicola)",
+      "category": "fungal",
+      "chemical_active": "Metalaxyl-M + Mancozeb (or resistant hybrid seed next season)",
+      "dosage": "2.0 g/L water under KVK supervision",
+      "phi_days": 15,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Rogue and burn infected plants immediately before sporangial spread",
+        "Adopt 2-3 year crop rotation and resistant hybrids"
+      ],
+      "localized_summary": {
+        "en": "Uproot and destroy infected plants early; consult KVK before applying Metalaxyl + Mancozeb.",
+        "kn": "ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ತಕ್ಷಣ ಕಿತ್ತು ನಾಶಪಡಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಸಿಂಪಡಿಸಿ.",
+        "hi": "संक्रमित पौधे तुरंत उखाड़कर नष्ट करें और केवीके सलाह के बाद ही मेटालैक्सिल + मैन्कोजेब का उपयोग करें।",
+        "mr": "बाधित रोपे तात्काळ उपटून नष्ट करा आणि केव्हीके सल्ल्यानंतरच फवारणी करा."
+      }
+    },
+    "bajra_blast": {
+      "treatment_id": "trt_bajra_blast",
+      "crop_id": "bajra",
+      "disease_label": "bajra_blast",
+      "display_name": "Bajra Leaf Blast (Pyricularia grisea)",
+      "category": "fungal",
+      "chemical_active": "Tricyclazole 75% WP or Azoxystrobin",
+      "dosage": "0.6 g/L water (Tricyclazole) under KVK guidance",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Maintain clean field bunds free of grassy weeds",
+        "Avoid excess nitrogen application"
+      ],
+      "localized_summary": {
+        "en": "Clear grassy weed hosts and apply Tricyclazole 75% WP (0.6 g/L) per KVK advice on a rain-free day.",
+        "kn": "ಹೊಲದ ಬದುಗಳಲ್ಲಿನ ಕಳೆಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಟ್ರೈಸೈಕ್ಲಾಜೋಲ್ ಸಿಂಪಡಿಸಿ.",
+        "hi": "मेड़ों से खरपतवार साफ करें और केवीके सलाह से साफ मौसम में ट्राइसाइक्लाजोल (0.6 ग्राम/लीटर) का छिड़काव करें।",
+        "mr": "बांधावरील गवत काढा आणि केव्हीके सल्ल्याने कोरड्या दिवशी ट्रायसायक्लाझोल फवारणी करा."
+      }
+    },
+    "bajra_ergot": {
+      "treatment_id": "trt_bajra_ergot",
+      "crop_id": "bajra",
+      "disease_label": "bajra_ergot",
+      "display_name": "Bajra Ergot (Claviceps fusiformis)",
+      "category": "fungal",
+      "chemical_active": "Ziram or Mancozeb 75% WP at boot-leaf stage",
+      "dosage": "2.0 g/L water (Mancozeb) at flowering initiation",
+      "phi_days": 21,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Remove honeydew-oozing panicles cleanly; do NOT feed ergot grain to livestock",
+        "Use 10% brine floatation seed cleaning before sowing"
+      ],
+      "localized_summary": {
+        "en": "Remove infected earheads immediately and never feed ergot sclerotia to cattle or humans; consult KVK for flowering protection.",
+        "kn": "ಸೋಂಕಿತ ತೆನೆಗಳನ್ನು ತೆಗೆದುಹಾಕಿ ಮತ್ತು ಜಾನುವಾರುಗಳಿಗೆ ನೀಡಬೇಡಿ; ಕೆವಿಕೆ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "रोगग्रस्त बालियां हटाएं और इन्हें पशुओं को बिल्कुल न खिलाएं; केवीके सलाह अनुसार निवारक उपाय करें।",
+        "mr": "बाधित कणसे काढून टाका व जनावरांना देऊ नका; केव्हीकेचा सल्ला घ्या."
+      }
+    },
+    "gram_wilt_fusarium": {
+      "treatment_id": "trt_gram_wilt_fusarium",
+      "crop_id": "gram",
+      "disease_label": "gram_wilt_fusarium",
+      "display_name": "Chickpea Fusarium Wilt (Fusarium oxysporum)",
+      "category": "fungal",
+      "chemical_active": "Trichoderma viride bio-drench or Carbendazim spot drench",
+      "dosage": "Trichoderma 5 g/L or Carbendazim 1.0 g/L spot drench per KVK advice",
+      "phi_days": 21,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Uproot wilting plants cleanly without shaking soil",
+        "Follow 3-year crop rotation and sow wilt-resistant JG-11 next season"
+      ],
+      "localized_summary": {
+        "en": "Avoid waterlogging and foliar sprays (soil-borne fungus); uproot wilted plants and follow KVK drench advice.",
+        "kn": "ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಿ, ಬಾಡಿದ ಗಿಡಗಳನ್ನು ಕಿತ್ತುಹಾಕಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+        "hi": "खेत में जलभराव न होने दें, मुरझाए पौधे हटाएं और केवीके की सलाह से जड़ उपचार अपनाएं।",
+        "mr": "पाणी साचू देऊ नका, कोमेजलेली झाडे काढा आणि केव्हीके सल्ल्याने जमिनीतून उपाय करा."
+      }
+    },
+    "gram_ascochyta_blight": {
+      "treatment_id": "trt_gram_ascochyta_blight",
+      "crop_id": "gram",
+      "disease_label": "gram_ascochyta_blight",
+      "display_name": "Chickpea Ascochyta Blight (Ascochyta rabiei)",
+      "category": "fungal",
+      "chemical_active": "Chlorothalonil 75% WP or Mancozeb 75% WP",
+      "dosage": "2.0 g/L water on a dry day per KVK guidance",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Destroy crop debris after harvest",
+        "Avoid overhead irrigation during cool cloudy weather"
+      ],
+      "localized_summary": {
+        "en": "Avoid wet foliage conditions and apply Mancozeb/Chlorothalonil (2 g/L) per KVK advice on a dry day.",
+        "kn": "ಒದ್ದೆ ಹವಾಮಾನದಲ್ಲಿ ತೇವಾಂಶ ತಪ್ಪಿಸಿ ಮತ್ತು ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ಮ್ಯಾಂಕೋಜೆಬ್ (2 ಗ್ರಾಂ/ಲೀಟರ್) ಸಿಂಪಡಿಸಿ.",
+        "hi": "ठंडे बादल वाले मौसम में नमी से बचाएं और केवीके सलाह से मैन्कोजेब (2 ग्राम/लीटर) का सूखे दिन छिड़काव करें।",
+        "mr": "ओलसर हवामानात काळजी घ्या आणि केव्हीके सल्ल्याने मॅन्कोझेब (2 ग्रॅम/लिटर) कोरड्या दिवशी फवारा."
+      }
+    },
+    "gram_pod_borer": {
+      "treatment_id": "trt_gram_pod_borer",
+      "crop_id": "gram",
+      "disease_label": "gram_pod_borer",
+      "display_name": "Chickpea Pod Borer (Helicoverpa armigera)",
+      "category": "pest",
+      "chemical_active": "HaNPV 250 LE/ha or Emamectin Benzoate 5% SG (above ETL)",
+      "dosage": "0.4 g/L (Emamectin Benzoate) or HaNPV per KVK",
+      "phi_days": 14,
+      "spray_rain_sensitive": true,
+      "cultural_controls": [
+        "Install pheromone traps (5/acre) and bird perches (10-15/acre)",
+        "Scout at bud and early pod formation stages"
+      ],
+      "localized_summary": {
+        "en": "Install pheromone traps and bird perches; if larvae exceed threshold, follow KVK advice for HaNPV or Emamectin Benzoate.",
+        "kn": "ಫೆರೋಮೋನ್ ಬಲೆ ಮತ್ತು ಪಕ್ಷಿ ಕುಳಿತುಕೊಳ್ಳುವ ಕಂಬಗಳನ್ನು ಅಳವಡಿಸಿ; ಕೆವಿಕೆ ಸಲಹೆಯಂತೆ ನಿಯಂತ್ರಿಸಿ.",
+        "hi": "फेरोमोन ट्रैप और पक्षी अड्डे लगाएं; इल्ली बढ़ने पर केवीके सलाह से HaNPV या इमामेक्टिन बेंजोएट का छिड़काव करें।",
+        "mr": "कामगंध सापळे व पक्षी थांबे लावा; अळीचा प्रादुर्भाव वाढल्यास केव्हीके सल्ल्याने फवारणी करा."
+      }
+    },
+    "healthy": {
+      "treatment_id": "trt_healthy_preventive",
+      "crop_id": "all",
+      "disease_label": "healthy",
+      "display_name": "Healthy Foliage (No Disease Detected)",
+      "category": "healthy",
+      "chemical_active": "No chemical treatment required",
+      "dosage": "0",
+      "phi_days": 0,
+      "spray_rain_sensitive": false,
+      "cultural_controls": [
+        "Continue routine scouting once every 5-7 days",
+        "Maintain recommended irrigation schedule and balanced nutrition"
+      ],
+      "localized_summary": {
+        "en": "Leaf appears healthy. No pesticide or fungicide spray is needed; continue regular field monitoring.",
+        "kn": "ಎಲೆ ಆರೋಗ್ಯಕರವಾಗಿದೆ. ಯಾವುದೇ ಕೀಟನಾಶಕ ಅಥವಾ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಣೆಯ ಅಗತ್ಯವಿಲ್ಲ.",
+        "hi": "पत्ती स्वस्थ दिख रही है। किसी कीटनाशक या फफूंदनाशी के छिड़काव की आवश्यकता नहीं है।",
+        "mr": "पान निरोगी दिसत आहे. कोणत्याही कीटकनाशक किंवा बुरशीनाशक फवारणीची गरज नाही."
+      }
+    }
+  }
+}

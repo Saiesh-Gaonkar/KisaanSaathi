@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "intents": {
+    "PESTICIDE_DOSE_REFUSAL": {
+      "priority": 100,
+      "keywords": [
+        "which pesticide", "which insecticide", "which fungicide", "which chemical",
+        "which herbicide", "pesticide dose", "pesticide dosage", "spray dose",
+        "fungicide dose", "insecticide dose", "herbicide dose", "chemical dose",
+        "how much pesticide", "ml per liter", "ml per litre", "ml/l", "ml/litre",
+        "ml/liter", "gm/l", "gram per liter", "gram per litre",
+        "recommend a pesticide", "recommend pesticide", "prescribe pesticide",
+        "suggest chemical", "brand of pesticide", "chemical name",
+        "chlorpyrifos", "imidacloprid", "mancozeb", "carbendazim"
+      ]
+    },
+    "LOAN_SUBSIDY_OUT_OF_SCOPE": {
+      "priority": 95,
+      "keywords": [
+        "loan", "kcc", "kisan credit", "subsidy", "pm kisan", "pm-kisan",
+        "crop insurance", "fasal bima", "interest waiver", "govt scheme money"
+      ]
+    },
+    "SHC_SCAN": {
+      "priority": 90,
+      "keywords": ["scan shc", "soil health card photo", "read soil card", "upload shc", "extract soil card"]
+    },
+    "CONFIRM_ACTION": {
+      "priority": 85,
+      "exact_tokens": ["yes", "y", "yep", "yeah", "ok", "okay", "confirm", "save", "proceed", "yes please"]
+    },
+    "SEASONAL_RISK": {
+      "priority": 75,
+      "keywords": [
+        "terminal heat", "heat wave", "heat stress", "frost", "fog risk",
+        "late blight risk", "cold spell", "weather hazard"
+      ]
+    },
+    "SPRAY_WINDOW": {
+      "priority": 70,
+      "keywords": [
+        "spray", "spraying", "spray window", "safe to spray", "wind for spray",
+        "can i spray", "when to spray", "foliar"
+      ]
+    },
+    "IRRIGATION_CHECK": {
+      "priority": 65,
+      "keywords": [
+        "irrigate", "irrigated", "irrigation", "water the field", "water crop", "water my",
+        "watered", "log irrigation", "pump", "turn on pump", "need water", "watering",
+        "soil moisture", "awd", "standing water", "pre-harvest drain", "drip"
+      ],
+      "negations": ["do not irrigate right now because i want to sell", "not asking about water"]
+    },
+    "SELL_OR_HOLD": {
+      "priority": 60,
+      "keywords": [
+        "sell", "hold", "mandi", "apmc", "msp", "cold storage", "godown",
+        "ambient storage", "breakeven", "break-even", "market price", "bids", "wholesaler",
+        "sell or hold", "should i sell"
+      ],
+      "negations": ["don't sell", "dont sell", "do not sell", "not selling", "never sell"]
+    },
+    "SOIL_HEALTH": {
+      "priority": 55,
+      "keywords": [
+        "fertilizer", "fertiliser", "npk", "urea", "dap", "potash", "nitrogen",
+        "phosphorus", "potassium", "soil test", "soil health", "ph level", "nutrient dose"
+      ]
+    },
+    "PLOT_SETUP": {
+      "priority": 50,
+      "keywords": ["add plot", "new plot", "add field", "register plot", "setup field", "create plot"]
+    },
+    "GREETING": {
+      "priority": 20,
+      "exact_tokens": ["hi", "hello", "hey", "good morning", "good evening"]
+    }
+  }
+}

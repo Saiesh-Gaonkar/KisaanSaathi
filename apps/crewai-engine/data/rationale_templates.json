@@ -1,0 +1,44 @@
+{
+  "direct_for_mandi_backhaul": {
+    "en": "{channel_name} delivers Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) after Rs {c_logistics} logistics (27.5% backhaul saved), Rs {c_mandi} mandi handling, and Rs {c_shrinkage} transit shrinkage.",
+    "kn": "{channel_name} ನಿಮಗೆ ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ನೀಡುತ್ತದೆ; ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics} (27.5% ಬ್ಯಾಕ್‌ಹಾಲ್ ರಿಯಾಯಿತಿ), ಮಂಡಿ ಶುಲ್ಕ ರೂ. {c_mandi}, ಮತ್ತು ಸಾಗಾಣಿಕೆ ನಷ್ಟ ರೂ. {c_shrinkage} ಕಳೆದ ನಂತರ.",
+    "hi": "{channel_name} आपको शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) देता है; Rs {c_logistics} परिवहन (27.5% बैकहॉल छूट), Rs {c_mandi} मंडी शुल्क और Rs {c_shrinkage} पारगमन हानि काटने के बाद.",
+    "mr": "{channel_name} मधून तुम्हाला निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) मिळतात; रु. {c_logistics} वाहतूक (27.5% बॅकहॉल सूट), रु. {c_mandi} बाजार शुल्क आणि रु. {c_shrinkage} वाहतूक नुकसान वजा केल्यानंतर."
+  },
+  "direct_ex_farm": {
+    "en": "Farmgate pickup by {channel_name} yields Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) with Rs 0 transport, Rs 0 mandi fees, and Rs {p_trust} counterparty trust adjustment.",
+    "kn": "{channel_name} ಫಾರ್ಮ್‌ಗೇಟ್ ಖರೀದಿಯಿಂದ ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ಸಿಗುತ್ತದೆ; ಸಾಗಾಣಿಕೆ ಮತ್ತು ಮಂಡಿ ಶುಲ್ಕ ರೂ. 0, ವಿಶ್ವಾಸ ಹೊಂದಾಣಿಕೆ ರೂ. {p_trust}.",
+    "hi": "{channel_name} द्वारा खेत से सीधी खरीद पर शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) मिलते हैं; Rs 0 परिवहन, Rs 0 मंडी शुल्क और Rs {p_trust} विश्वसनीयता समायोजन।",
+    "mr": "{channel_name} कडून थेट शेतातून खरेदीवर निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) मिळतात; रु. 0 वाहतूक, रु. 0 बाजार शुल्क आणि रु. {p_trust} विश्वास समायोजन."
+  },
+  "direct_for_mandi_standard": {
+    "en": "{channel_name} delivers Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) over {distance_km} km after Rs {c_logistics} logistics, Rs {c_mandi} mandi handling, Rs {c_shrinkage} transit shrinkage, and Rs {p_trust} trust adjustment.",
+    "kn": "{channel_name} ({distance_km} ಕಿ.ಮೀ) ನಿಮಗೆ ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ನೀಡುತ್ತದೆ; ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics}, ಮಂಡಿ ಶುಲ್ಕ ರೂ. {c_mandi}, ನಷ್ಟ ರೂ. {c_shrinkage} ಮತ್ತು ವಿಶ್ವಾಸ ಹೊಂದಾಣಿಕೆ ರೂ. {p_trust} ಕಳೆದ ನಂತರ.",
+    "hi": "{channel_name} ({distance_km} किमी) आपको शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) देता है; Rs {c_logistics} परिवहन, Rs {c_mandi} मंडी शुल्क, Rs {c_shrinkage} हानि और Rs {p_trust} विश्वसनीयता समायोजन काटने के बाद.",
+    "mr": "{channel_name} ({distance_km} किमी) तुम्हाला निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) देते; रु. {c_logistics} वाहतूक, रु. {c_mandi} बाजार शुल्क, रु. {c_shrinkage} नुकसान आणि रु. {p_trust} विश्वास समायोजन वजा केल्यानंतर."
+  },
+  "direct_for_mandi_split_load": {
+    "en": "{channel_name} requires {trips_required} split-load trips ({distance_km} km) and delivers Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) after Rs {c_logistics} logistics, Rs {c_mandi} mandi fees, and Rs {c_shrinkage} shrinkage.",
+    "kn": "{channel_name} ({distance_km} ಕಿ.ಮೀ) ಕ್ಕೆ {trips_required} ಟ್ರಿಪ್‌ಗಳು ಬೇಕಾಗುತ್ತವೆ; ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ಸಿಗುತ್ತದೆ (ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics}, ಮಂಡಿ ರೂ. {c_mandi}, ನಷ್ಟ ರೂ. {c_shrinkage}).",
+    "hi": "{channel_name} ({distance_km} किमी) के लिए {trips_required} स्प्लिट-लोड ट्रिप आवश्यक हैं; Rs {c_logistics} परिवहन, Rs {c_mandi} मंडी शुल्क और Rs {c_shrinkage} हानि के बाद शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) मिलते हैं.",
+    "mr": "{channel_name} ({distance_km} किमी) साठी {trips_required} स्प्लिट-लोड फेऱ्या लागतात; रु. {c_logistics} वाहतूक, रु. {c_mandi} बाजार शुल्क आणि रु. {c_shrinkage} नुकसान वजा करून निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) मिळतात."
+  },
+  "apmc_mandi_backhaul": {
+    "en": "APMC benchmark at {channel_name} ({distance_km} km) returns Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) after Rs {c_logistics} logistics (27.5% backhaul saved), Rs {c_mandi} mandi charges, and Rs {c_shrinkage} shrinkage.",
+    "kn": "{channel_name} ({distance_km} ಕಿ.ಮೀ) ಎಪಿಎಂಸಿ ಮಂಡಿಯು ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ನೀಡುತ್ತದೆ; ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics} (27.5% ಬ್ಯಾಕ್‌ಹಾಲ್ ರಿಯಾಯಿತಿ), ಮಂಡಿ ಶುಲ್ಕ ರೂ. {c_mandi} ಮತ್ತು ನಷ್ಟ ರೂ. {c_shrinkage}.",
+    "hi": "{channel_name} ({distance_km} किमी) एपीएमसी मंडी में Rs {c_logistics} परिवहन (27.5% बैकहॉल छूट), Rs {c_mandi} मंडी शुल्क और Rs {c_shrinkage} हानि के बाद शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) मिलते हैं.",
+    "mr": "{channel_name} ({distance_km} किमी) एपीएमसी बाजारामध्ये रु. {c_logistics} वाहतूक (27.5% बॅकहॉल सूट), रु. {c_mandi} बाजार शुल्क आणि रु. {c_shrinkage} नुकसान वजा करून निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) मिळतात."
+  },
+  "apmc_mandi_standard": {
+    "en": "APMC benchmark at {channel_name} ({distance_km} km) returns Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) after Rs {c_logistics} logistics, Rs {c_mandi} mandi charges, Rs {c_shrinkage} shrinkage, and Rs {p_trust} trust adjustment.",
+    "kn": "{channel_name} ({distance_km} ಕಿ.ಮೀ) ಎಪಿಎಂಸಿ ಮಂಡಿಯು ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ನೀಡುತ್ತದೆ; ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics}, ಮಂಡಿ ಶುಲ್ಕ ರೂ. {c_mandi}, ನಷ್ಟ ರೂ. {c_shrinkage}, ವಿಶ್ವಾಸ ಹೊಂದಾಣಿಕೆ ರೂ. {p_trust}.",
+    "hi": "{channel_name} ({distance_km} किमी) एपीएमसी मंडी में Rs {c_logistics} परिवहन, Rs {c_mandi} मंडी शुल्क, Rs {c_shrinkage} हानि और Rs {p_trust} विश्वसनीयता समायोजन के बाद शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) मिलते हैं.",
+    "mr": "{channel_name} ({distance_km} किमी) एपीएमसी बाजारामध्ये रु. {c_logistics} वाहतूक, रु. {c_mandi} बाजार शुल्क, रु. {c_shrinkage} नुकसान आणि रु. {p_trust} विश्वास समायोजन वजा करून निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) मिळतात."
+  },
+  "cold_storage_hold": {
+    "en": "Holding in {channel_name} for {hold_days} days targets Rs {net_realization} net (Rs {effective_price_per_qtl}/qtl) after Rs {c_holding} storage rent and shrinkage, plus Rs {c_logistics} transport.",
+    "kn": "{channel_name} ನಲ್ಲಿ {hold_days} ದಿನ ಶೇಖರಣೆ ಮಾಡುವುದರಿಂದ ಶೇಖರಣಾ ವೆಚ್ಚ ರೂ. {c_holding} ಮತ್ತು ಸಾಗಾಣಿಕೆ ರೂ. {c_logistics} ಕಳೆದ ನಂತರ ನಿವ್ವಳ ರೂ. {net_realization} (ರೂ. {effective_price_per_qtl}/ಕ್ವಿಂಟಾಲ್) ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ.",
+    "hi": "{channel_name} में {hold_days} दिनों तक भंडारण करने पर Rs {c_holding} कोल्ड स्टोरेज खर्च और Rs {c_logistics} परिवहन के बाद शुद्ध Rs {net_realization} (Rs {effective_price_per_qtl}/क्विंटल) अनुमानित हैं.",
+    "mr": "{channel_name} मध्ये {hold_days} दिवस साठवणूक केल्यास रु. {c_holding} शीतगृह खर्च आणि रु. {c_logistics} वाहतूक वजा करून निव्वळ रु. {net_realization} (रु. {effective_price_per_qtl}/क्विंटल) अपेक्षित आहेत."
+  }
+}

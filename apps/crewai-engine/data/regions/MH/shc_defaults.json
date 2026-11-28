@@ -1,0 +1,50 @@
+{
+  "MH_NSK": {
+    "district": "Nashik",
+    "soil_type": "black_cotton",
+    "texture_class": "clay_loam",
+    "ph": 7.5,
+    "ec_ds_m": 0.36,
+    "oc_pct": 0.54,
+    "n_kg_ha": 225.0,
+    "p_kg_ha": 22.5,
+    "k_kg_ha": 330.0,
+    "s_ppm": 12.8,
+    "zn_ppm": 0.56,
+    "fe_ppm": 4.1,
+    "b_ppm": 0.60,
+    "mn_ppm": 6.1,
+    "cu_ppm": 1.3,
+    "source": "MPKV Rahuri / SHC Cycle IV Nashik District Benchmark",
+    "year": 2025,
+    "verified": true
+  },
+  "MH_PUN": {
+    "district": "Pune",
+    "soil_type": "black_cotton",
+    "texture_class": "clay_loam",
+    "ph": 7.4,
+    "ec_ds_m": 0.33,
+    "oc_pct": 0.58,
+    "n_kg_ha": 232.0,
+    "p_kg_ha": 24.0,
+    "k_kg_ha": 320.0,
+    "source": "Indicative District SHC Baseline — Maharashtra Cycle IV",
+    "year": 2025,
+    "verified": false
+  },
+  "MH_NGP": {
+    "district": "Nagpur",
+    "soil_type": "black_cotton",
+    "texture_class": "clay",
+    "ph": 7.8,
+    "ec_ds_m": 0.45,
+    "oc_pct": 0.50,
+    "n_kg_ha": 215.0,
+    "p_kg_ha": 20.0,
+    "k_kg_ha": 350.0,
+    "source": "Indicative District SHC Baseline — Maharashtra Cycle IV",
+    "year": 2025,
+    "verified": false
+  }
+}

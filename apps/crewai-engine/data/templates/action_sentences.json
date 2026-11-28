@@ -1,0 +1,119 @@
+{
+  "_meta": {
+    "description": "Python-owned deterministic core action sentences keyed by decision enum across en, hi, kn, pa, mr.",
+    "allowed_tokens": "{{n:key}}, {{t:key}}, {{time:key}}, {{date:key}}",
+    "version": "2.5D"
+  },
+  "IRRIGATE_NOW": {
+    "en": "Irrigate {{t:crop_name}} now with {{n:gross_mm}} ({{n:total_liters}} total).",
+    "hi": "अभी {{t:crop_name}} में {{n:gross_mm}} (कुल {{n:total_liters}}) सिंचाई करें।",
+    "kn": "ಈಗ {{t:crop_name}} ಬೆಳೆಗೆ {{n:gross_mm}} (ಒಟ್ಟು {{n:total_liters}}) ನೀರು ಹಾಯಿಸಿ.",
+    "pa": "ਹੁਣ {{t:crop_name}} ਨੂੰ {{n:gross_mm}} (ਕੁੱਲ {{n:total_liters}}) ਪਾਣੀ ਦਿਓ।",
+    "mr": "आता {{t:crop_name}} पिकास {{n:gross_mm}} (एकूण {{n:total_liters}}) पाणी द्या."
+  },
+  "IRRIGATE_LATER": {
+    "en": "Schedule {{t:crop_name}} irrigation during {{time:window}} with {{n:gross_mm}}.",
+    "hi": "{{t:crop_name}} में {{time:window}} के बीच {{n:gross_mm}} सिंचाई करें।",
+    "kn": "{{t:crop_name}} ಬೆಳೆಗೆ {{time:window}} ಅವಧಿಯಲ್ಲಿ {{n:gross_mm}} ನೀರು ಹಾಯಿಸಿ.",
+    "pa": "{{t:crop_name}} ਨੂੰ {{time:window}} ਦੌਰਾਨ {{n:gross_mm}} ਪਾਣੀ ਦਿਓ।",
+    "mr": "{{t:crop_name}} पिकास {{time:window}} दरम्यान {{n:gross_mm}} पाणी द्या."
+  },
+  "SKIP_RAIN": {
+    "en": "Skip irrigation for {{t:crop_name}} today due to expected rain of {{n:forecast_rain_mm}}.",
+    "hi": "अनुमानित {{n:forecast_rain_mm}} बारिश के कारण आज {{t:crop_name}} की सिंचाई टाल दें।",
+    "kn": "ಮಳೆಯ ಮುನ್ಸೂಚನೆ ({{n:forecast_rain_mm}}) ಇರುವುದರಿಂದ ಇಂದು {{t:crop_name}} ಬೆಳೆಗೆ ನೀರು ಹಾಯಿಸಬೇಡಿ.",
+    "pa": "ਮੀਂਹ ({{n:forecast_rain_mm}}) ਦੀ ਸੰਭਾਵਨਾ ਕਾਰਨ ਅੱਜ {{t:crop_name}} ਨੂੰ ਪਾਣੀ ਨਾ ਦਿਓ।",
+    "mr": "पावसाच्या अंदाजामुळे ({{n:forecast_rain_mm}}) आज {{t:crop_name}} साठी सिंचन टाळा."
+  },
+  "SKIP_MOIST_SOIL": {
+    "en": "Skip irrigation for {{t:crop_name}}; root-zone moisture is adequate.",
+    "hi": "{{t:crop_name}} में नमी पर्याप्त है, इसलिए आज सिंचाई न करें।",
+    "kn": "{{t:crop_name}} ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶ ಸಾಕಷ್ಟಿರುವುದರಿಂದ ಇಂದು ನೀರು ಹಾಯಿಸಬೇಡಿ.",
+    "pa": "{{t:crop_name}} ਵਿੱਚ ਨਮੀ ਕਾਫ਼ੀ ਹੈ, ਇਸ ਲਈ ਅੱਜ ਪਾਣੀ ਨਾ ਦਿਓ।",
+    "mr": "{{t:crop_name}} जमिनीत ओलावा पुरेसा असल्याने आज पाणी देऊ नका."
+  },
+  "NOT_APPLICABLE_RAINFED": {
+    "en": "{{t:crop_name}} plot is rainfed; pump irrigation schedule is not applicable.",
+    "hi": "{{t:crop_name}} खेत वर्षा-आधारित है; पंप सिंचाई लागू नहीं है।",
+    "kn": "{{t:crop_name}} ಮಳೆಯಾಶ್ರಿತ ಬೆಳೆಯಾಗಿದ್ದು, ಪಂಪ್ ನೀರಾವರಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+    "pa": "{{t:crop_name}} ਖੇਤ ਬਾਰਿਸ਼-ਆਧਾਰਿਤ ਹੈ; ਪੰਪ ਸਿੰਚਾਈ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।",
+    "mr": "{{t:crop_name}} क्षेत्र पावसावर अवलंबून असल्याने पंप सिंचन लागू नाही."
+  },
+  "STOP_PREHARVEST_DRAIN": {
+    "en": "Stop paddy irrigation now for pre-harvest field drainage before harvest around {{date:harvest}}.",
+    "hi": "कटाई ({{date:harvest}}) से पहले खेत सुखाने के लिए धान की सिंचाई अब बंद करें।",
+    "kn": "ಕೊಯ್ಲಿಗೆ ({{date:harvest}}) ಮುನ್ನ ಗದ್ದೆ ಒಣಗಿಸಲು ಭತ್ತದ ನೀರಾವರಿಯನ್ನು ಈಗ ನಿಲ್ಲಿಸಿ.",
+    "pa": "ਕਟਾਈ ({{date:harvest}}) ਤੋਂ ਪਹਿਲਾਂ ਖੇਤ ਸੁਕਾਉਣ ਲਈ ਝੋਨੇ ਨੂੰ ਪਾਣੀ ਦੇਣਾ ਬੰਦ ਕਰੋ।",
+    "mr": "कापणीपूर्वी ({{date:harvest}}) शेत सुकवण्यासाठी भाताचे पाणी आता बंद करा."
+  },
+  "SPRAY_SAFE": {
+    "en": "Weather is safe for spraying during {{time:window}}; confirm product and dose with KVK helpline {{t:kvk_helpline}}.",
+    "hi": "{{time:window}} के बीच छिड़काव के लिए मौसम सुरक्षित है; दवा और मात्रा के लिए केवीके {{t:kvk_helpline}} से पूछें।",
+    "kn": "{{time:window}} ಅವಧಿಯಲ್ಲಿ ಸಿಂಪಡಣೆಗೆ ಹವಾಮಾನ ಸುರಕ್ಷಿತವಾಗಿದೆ; ಔಷಧಿ ಮತ್ತು ಪ್ರಮಾಣಕ್ಕೆ ಕೆವಿಕೆ {{t:kvk_helpline}} ಸಂಪರ್ಕಿಸಿ.",
+    "pa": "{{time:window}} ਦੌਰਾਨ ਛਿੜਕਾਅ ਲਈ ਮੌਸਮ ਸੁਰੱਖਿਅਤ ਹੈ; ਦਵਾਈ ਅਤੇ ਮਾਤਰਾ ਲਈ ਕੇਵੀਕੇ {{t:kvk_helpline}} ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+    "mr": "{{time:window}} दरम्यान फवारणीसाठी हवामान सुरक्षित आहे; औषध व प्रमाणासाठी केव्हीके {{t:kvk_helpline}} वर संपर्क साधा."
+  },
+  "SPRAY_BLOCKED": {
+    "en": "Do not spray now due to unsafe weather; consult KVK helpline {{t:kvk_helpline}} for safe timing and product advice.",
+    "hi": "प्रतिकूल मौसम के कारण अभी छिड़काव न करें; सही समय और दवा के लिए केवीके {{t:kvk_helpline}} से सलाह लें।",
+    "kn": "ಪ್ರತಿಕೂಲ ಹವಾಮಾನದ ಕಾರಣ ಈಗ ಸಿಂಪಡಿಸಬೇಡಿ; ಸುರಕ್ಷಿತ ಸಮಯ ಮತ್ತು ಔಷಧಿ ಸಲಹೆಗೆ ಕೆವಿಕೆ {{t:kvk_helpline}} ಸಂಪರ್ಕಿಸಿ.",
+    "pa": "ਖ਼ਰਾਬ ਮੌਸਮ ਕਾਰਨ ਹੁਣ ਛਿੜਕਾਅ ਨਾ ਕਰੋ; ਸੁਰੱਖਿਅਤ ਸਮੇਂ ਅਤੇ ਦਵਾਈ ਲਈ ਕੇਵੀਕੇ {{t:kvk_helpline}} ਨਾਲ ਸਲਾਹ ਕਰੋ।",
+    "mr": "प्रतिकूल हवामानामुळे आता फवारणी करू नका; सुरक्षित वेळ व औषधासाठी केव्हीके {{t:kvk_helpline}} कडून सल्ला घ्या."
+  },
+  "MSP_RECOMMENDED": {
+    "en": "Sell {{t:crop_name}} via MSP procurement at {{n:effective_price}} net ({{n:net_realization}} total).",
+    "hi": "{{t:crop_name}} को एमएसपी खरीद केंद्र पर {{n:effective_price}} शुद्ध दर (कुल {{n:net_realization}}) पर बेचें।",
+    "kn": "{{t:crop_name}} ಅನ್ನು ಎಂಎಸ್‌ಪಿ ಖರೀದಿ ಕೇಂದ್ರದಲ್ಲಿ ನಿವ್ವಳ {{n:effective_price}} ದರಕ್ಕೆ (ಒಟ್ಟು {{n:net_realization}}) ಮಾರಾಟ ಮಾಡಿ.",
+    "pa": "{{t:crop_name}} ਨੂੰ ਐਮਐਸਪੀ ਖਰੀਦ ਕੇਂਦਰ 'ਤੇ ਸ਼ੁੱਧ {{n:effective_price}} ਭਾਅ (ਕੁੱਲ {{n:net_realization}}) 'ਤੇ ਵੇਚੋ।",
+    "mr": "{{t:crop_name}} पिकाची एमएसपी केंद्रावर निव्वळ {{n:effective_price}} दराने (एकूण {{n:net_realization}}) विक्री करा."
+  },
+  "DIRECT_BUYER_RECOMMENDED": {
+    "en": "Sell {{t:crop_name}} to buyer {{t:buyer_name}} for {{n:net_realization}} net ({{n:effective_price}}).",
+    "hi": "{{t:crop_name}} को खरीदार {{t:buyer_name}} को शुद्ध {{n:net_realization}} ({{n:effective_price}}) पर बेचें।",
+    "kn": "{{t:crop_name}} ಅನ್ನು ಖರೀದಿದಾರ {{t:buyer_name}} ಅವರಿಗೆ ನಿವ್ವಳ {{n:net_realization}} ({{n:effective_price}}) ಕ್ಕೆ ಮಾರಾಟ ಮಾಡಿ.",
+    "pa": "{{t:crop_name}} ਨੂੰ ਖਰੀਦਦਾਰ {{t:buyer_name}} ਨੂੰ ਸ਼ੁੱਧ {{n:net_realization}} ({{n:effective_price}}) 'ਤੇ ਵੇਚੋ।",
+    "mr": "{{t:crop_name}} खरेदीदार {{t:buyer_name}} यांना निव्वळ {{n:net_realization}} ({{n:effective_price}}) दराने विका."
+  },
+  "APMC_MANDI_RECOMMENDED": {
+    "en": "Sell {{t:crop_name}} at {{t:mandi_name}} for {{n:net_realization}} net ({{n:effective_price}}).",
+    "hi": "{{t:crop_name}} को {{t:mandi_name}} मंडी में शुद्ध {{n:net_realization}} ({{n:effective_price}}) पर बेचें।",
+    "kn": "{{t:crop_name}} ಅನ್ನು {{t:mandi_name}} ಮಂಡಿಯಲ್ಲಿ ನಿವ್ವಳ {{n:net_realization}} ({{n:effective_price}}) ಕ್ಕೆ ಮಾರಾಟ ಮಾಡಿ.",
+    "pa": "{{t:crop_name}} ਨੂੰ {{t:mandi_name}} ਮੰਡੀ ਵਿੱਚ ਸ਼ੁੱਧ {{n:net_realization}} ({{n:effective_price}}) 'ਤੇ ਵੇਚੋ।",
+    "mr": "{{t:crop_name}} ची {{t:mandi_name}} बाजारात निव्वळ {{n:net_realization}} ({{n:effective_price}}) दराने विक्री करा."
+  },
+  "HOLD_COLD_STORAGE": {
+    "en": "Cold-storage hold requires {{n:breakeven_price}} after {{n:hold_days}} to break even on {{t:crop_name}}.",
+    "hi": "{{t:crop_name}} को {{n:hold_days}} कोल्ड स्टोरेज में रखने पर ब्रेक-ईवन के लिए {{n:breakeven_price}} भाव चाहिए।",
+    "kn": "{{t:crop_name}} ಅನ್ನು {{n:hold_days}} ಕೋಲ್ಡ್ ಸ್ಟೋರೇಜ್‌ನಲ್ಲಿ ಇಟ್ಟರೆ ಲಾಭ-ನಷ್ಟ ಸಮತೋಲನಕ್ಕೆ {{n:breakeven_price}} ಬೆಲೆ ಬೇಕಾಗುತ್ತದೆ.",
+    "pa": "{{t:crop_name}} ਨੂੰ {{n:hold_days}} ਕੋਲਡ ਸਟੋਰੇਜ ਵਿੱਚ ਰੱਖਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਲਈ {{n:breakeven_price}} ਭਾਅ ਚਾਹੀਦਾ ਹੈ।",
+    "mr": "{{t:crop_name}} शीतगृहात {{n:hold_days}} ठेवल्यास ना नफा ना तोटा पातळीसाठी {{n:breakeven_price}} दर आवश्यक आहे."
+  },
+  "HOLD_AMBIENT": {
+    "en": "On-farm godown hold requires {{n:breakeven_price}} after {{n:hold_days}} to break even on {{t:crop_name}}.",
+    "hi": "{{t:crop_name}} को अपने गोदाम में {{n:hold_days}} रखने पर ब्रेक-ईवन के लिए {{n:breakeven_price}} भाव चाहिए।",
+    "kn": "{{t:crop_name}} ಅನ್ನು ಗೋದಾಮಿನಲ್ಲಿ {{n:hold_days}} ಇಟ್ಟರೆ ಸಮತೋಲನಕ್ಕೆ {{n:breakeven_price}} ಬೆಲೆ ಅಗತ್ಯವಿದೆ.",
+    "pa": "{{t:crop_name}} ਨੂੰ ਆਪਣੇ ਗੋਦਾਮ ਵਿੱਚ {{n:hold_days}} ਰੱਖਣ 'ਤੇ ਬ੍ਰੇਕ-ਈਵਨ ਲਈ {{n:breakeven_price}} ਭਾਅ ਚਾਹੀਦਾ ਹੈ।",
+    "mr": "{{t:crop_name}} घरगुती गोदामात {{n:hold_days}} साठवल्यास समतोलासाठी {{n:breakeven_price}} दर आवश्यक आहे."
+  },
+  "NPK_ADVISORY": {
+    "en": "Recommended NPK dose for {{t:crop_name}} is {{n:n_dose}}, {{n:p_dose}}, and {{n:k_dose}}.",
+    "hi": "{{t:crop_name}} के लिए अनुशंसित उर्वरक मात्रा नाइट्रोजन {{n:n_dose}}, फॉस्फोरस {{n:p_dose}} और पोटाश {{n:k_dose}} है।",
+    "kn": "{{t:crop_name}} ಬೆಳೆಗೆ ಶಿಫಾರಸು ಮಾಡಲಾದ ಎನ್‌ಪಿಕೆ ಪ್ರಮಾಣ ಸಾರಜನಕ {{n:n_dose}}, ರಂಜಕ {{n:p_dose}} ಮತ್ತು ಪೊಟ್ಯಾಶ್ {{n:k_dose}}.",
+    "pa": "{{t:crop_name}} ਲਈ ਸਿਫ਼ਾਰਿਸ਼ ਕੀਤੀ ਖਾਦ ਮਾਤਰਾ ਨਾਈਟ੍ਰੋਜਨ {{n:n_dose}}, ਫਾਸਫੋਰਸ {{n:p_dose}} ਅਤੇ ਪੋਟਾਸ਼ {{n:k_dose}} ਹੈ।",
+    "mr": "{{t:crop_name}} साठी शिफारस केलेली खत मात्रा नत्र {{n:n_dose}}, स्फुरद {{n:p_dose}} आणि पालाश {{n:k_dose}} आहे."
+  },
+  "PESTICIDE_DOSE_REFUSAL": {
+    "en": "Consult your local KVK helpline {{t:kvk_helpline}} for approved pesticide product and dosage guidance.",
+    "hi": "अनुमोदित कीटनाशक उत्पाद और खुराक के लिए कृपया स्थानीय केवीके हेल्पलाइन {{t:kvk_helpline}} से संपर्क करें।",
+    "kn": "ಅನುಮೋದಿತ ಕೀಟನಾಶಕ ಮತ್ತು ಪ್ರಮಾಣದ ಮಾಹಿತಿಗಾಗಿ ಸ್ಥಳೀಯ ಕೆವಿಕೆ ಸಹಾಯವಾಣಿ {{t:kvk_helpline}} ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "pa": "ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਕੀਟਨਾਸ਼ਕ ਅਤੇ ਮਾਤਰਾ ਦੀ ਜਾਣਕਾਰੀ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਕੇਵੀਕੇ ਹੈਲਪਲਾਈਨ {{t:kvk_helpline}} ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+    "mr": "मान्यताप्राप्त कीटकनाशक व प्रमाणासाठी कृपया केव्हीके हेल्पलाइन {{t:kvk_helpline}} शी संपर्क साधा."
+  },
+  "LOAN_SUBSIDY_OUT_OF_SCOPE": {
+    "en": "Farm loan and subsidy eligibility are outside this agronomy advisor; contact your bank or agriculture office.",
+    "hi": "कृषि ऋण और सब्सिडी पात्रता इस सलाह सेवा से बाहर है; कृपया अपने बैंक या कृषि कार्यालय से संपर्क करें।",
+    "kn": "ಕೃಷಿ ಸಾಲ ಮತ್ತು ಸಬ್ಸಿಡಿ ಮಾಹಿತಿ ಈ ಸಲಹಾ ಸೇವೆಯ ವ್ಯಾಪ್ತಿಯಲ್ಲಿಲ್ಲ; ದಯವಿಟ್ಟು ಬ್ಯಾಂಕ್ ಅಥವಾ ಕೃಷಿ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "pa": "ਖੇਤੀ ਕਰਜ਼ਾ ਅਤੇ ਸਬਸਿਡੀ ਦੀ ਜਾਣਕਾਰੀ ਇਸ ਸਲਾਹ ਸੇਵਾ ਤੋਂ ਬਾਹਰ ਹੈ; ਕਿਰਪਾ ਕਰਕੇ ਬੈਂਕ ਜਾਂ ਖੇਤੀਬਾੜੀ ਦਫ਼ਤਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+    "mr": "शेती कर्ज व अनुदान पात्रता या सल्लामसलत सेवेबाहेर आहे; कृपया बँक किंवा कृषी कार्यालयाशी संपर्क साधा."
+  }
+}

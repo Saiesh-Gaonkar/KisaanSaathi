@@ -24,7 +24,7 @@ def create_logistics_risk_agent(llm) -> Agent:
     Factory function that creates the Logistics & Risk Agent.
 
     Args:
-        llm: A CrewAI-compatible LLM instance (e.g., Gemini via LiteLLM).
+        llm: A native CrewAI GeminiCompletion LLM instance (thinking_level="medium").
 
     Returns:
         A configured CrewAI Agent.
@@ -74,12 +74,15 @@ def create_logistics_risk_task(
         A CrewAI Task that gathers logistics and risk data.
     """
     farmer_address = (
-        farmer_location.get("address")
+        farmer_location.get("formatted_address")
+        or farmer_location.get("village")
+        or farmer_location.get("district")
+        or farmer_location.get("address")
         or farmer_location.get("village_or_district")
         or "Hubballi"
     )
-    farmer_lat = farmer_location.get("latitude", "")
-    farmer_lng = farmer_location.get("longitude", "")
+    farmer_lat = farmer_location.get("lat", farmer_location.get("latitude", ""))
+    farmer_lng = farmer_location.get("lng", farmer_location.get("longitude", ""))
     farmer_coords = f"{farmer_lat},{farmer_lng}" if farmer_lat and farmer_lng else ""
 
     return Task(
@@ -97,8 +100,9 @@ def create_logistics_risk_task(
             "have is_backhaul=true (these qualify for the 27.5% backhaul discount).\n"
             "3. For each relevant route/destination, if coordinates are available, "
             "use 'Get Distance Between Locations' to verify or supplement distances.\n"
-            f"4. Filter out transporters whose capacity_qtl < {quantity_qtl} "
-            "(they can't carry the full batch).\n"
+            f"4. Compute trips_required = ceil({quantity_qtl} / capacity_qtl). Reject routes "
+            "only if trips_required > 3 (EXCEEDS_MAX_TRIPS); keep routes needing 1-3 trips "
+            "(2-3 trips use SPLIT_LOAD mode).\n"
             "5. Compile all logistics data into a structured summary.\n\n"
             "IMPORTANT: Do NOT compute any monetary figures yourself. "
             "Just gather distances, decay rates, backhaul flags, and tariffs. "

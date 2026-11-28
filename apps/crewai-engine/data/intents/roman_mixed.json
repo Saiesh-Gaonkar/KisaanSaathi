@@ -1,0 +1,78 @@
+{
+  "language": "roman_mixed",
+  "intents": {
+    "PESTICIDE_DOSE_REFUSAL": {
+      "priority": 100,
+      "keywords": [
+        "kaunsi dawai", "kaun si dawai", "kaunsa dawa", "dawai ka naam", "kitna ml", "kitne ml",
+        "kitni dawai", "kitni dawa", "yaava aushadhi", "yava aushadhi", "yaava keetanashaka",
+        "keetanashaka", "eshtu ml", "kitta ml", "dawa batao", "spray kaunsi",
+        "pesticide batao", "insecticide batao", "kaun si spray", "kehdi dawai",
+        "konte aushadh", "kiti ml"
+      ]
+    },
+    "LOAN_SUBSIDY_OUT_OF_SCOPE": {
+      "priority": 95,
+      "keywords": [
+        "karz", "kisan loan", "subsidy kab", "yojana paisa", "pm kisan", "bima claim", "saala"
+      ]
+    },
+    "SHC_SCAN": {
+      "priority": 90,
+      "keywords": [
+        "mitti swasthya card", "mruda swasthya card", "soil health card", "swasthya card scan",
+        "card scan", "mannina card", "arogya card scan"
+      ]
+    },
+    "CONFIRM_ACTION": {
+      "priority": 85,
+      "exact_tokens": ["haan", "ha", "hanji", "haudu", "houdu", "houda", "ho", "hoy", "theek hai", "sari", "karo"]
+    },
+    "SEASONAL_RISK": {
+      "priority": 75,
+      "keywords": [
+        "pala padne", "pala ya loo", "pala", "loo ka khatra", "kohra",
+        "garmi ka asar", "heatwave", "jhulsa", "angamari"
+      ]
+    },
+    "SPRAY_WINDOW": {
+      "priority": 70,
+      "keywords": [
+        "spray kar", "spray kare", "spray karu", "spray chhidkav", "chhidkav",
+        "chhidak", "simpadane", "simpedane", "fawarani", "spray time"
+      ]
+    },
+    "IRRIGATION_CHECK": {
+      "priority": 65,
+      "keywords": [
+        "pani dena", "pani du", "pani de", "pani lagana", "pani kab", "sinchai",
+        "neeru hakbeka", "neeru hakodu", "neeru bidbeka", "neeru kodabeka",
+        "paani dena", "paani launa", "motor chala", "motor chalu"
+      ]
+    },
+    "SELL_OR_HOLD": {
+      "priority": 60,
+      "keywords": [
+        "bechna", "bech du", "becho ya", "beche ya", "beche", "bechna chahiye",
+        "mandi rate", "mandi bhav", "mandiyalli", "msp kya", "bhav kya", "rate kya",
+        "bele eshtu", "hold kar", "godown mein", "godam me", "godam mein", "godam",
+        "cold storage mein", "cold storage me", "maarbeka", "maarabeka", "marata", "vikaycha"
+      ],
+      "negations": ["mat becho", "bechna nahi", "nahi bechna", "mat bechna", "maarbeda", "maarbaeda", "na vecho"]
+    },
+    "SOIL_HEALTH": {
+      "priority": 55,
+      "keywords": [
+        "khad", "khaad", "urea kitna", "dap kitna", "mitti janch", "soil card", "mannu parikshe"
+      ]
+    },
+    "PLOT_SETUP": {
+      "priority": 50,
+      "keywords": ["naya khet", "plot add", "khet jodna", "hosa hola", "hosa plot"]
+    },
+    "GREETING": {
+      "priority": 20,
+      "exact_tokens": ["namaste", "namaskara", "sat sri akal", "ram ram", "vanakkam"]
+    }
+  }
+}

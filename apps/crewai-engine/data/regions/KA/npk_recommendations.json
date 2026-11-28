@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "description": "State NPK fertilizer recommendations (kg/ha) by crop and ICAR nutrient rating class for Karnataka.",
+    "source": "UAS Dharwad & IIHR Bengaluru Package of Practices",
+    "year": 2025,
+    "version": "2.5A"
+  },
+  "tomato": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 100, "k_kg_ha": 100, "source": "IIHR Bengaluru / UAS Dharwad STCR", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 120, "p_kg_ha": 80, "k_kg_ha": 80, "source": "UAS Dharwad Package of Practices", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 90, "p_kg_ha": 60, "k_kg_ha": 60, "source": "UAS Dharwad STCR Adjustment", "year": 2025, "verified": true }
+  },
+  "onion": {
+    "low": { "n_kg_ha": 125, "p_kg_ha": 63, "k_kg_ha": 63, "source": "DOGR / UAS Dharwad STCR", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 50, "source": "UAS Dharwad Package of Practices", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 75, "p_kg_ha": 38, "k_kg_ha": 38, "source": "UAS Dharwad STCR Adjustment", "year": 2025, "verified": true }
+  },
+  "green_chilli": {
+    "low": { "n_kg_ha": 125, "p_kg_ha": 63, "k_kg_ha": 63, "source": "UAS Dharwad Byadgi Chilli PoP", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 50, "source": "UAS Dharwad Byadgi Chilli PoP", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 75, "p_kg_ha": 38, "k_kg_ha": 38, "source": "UAS Dharwad Byadgi Chilli PoP", "year": 2025, "verified": true }
+  },
+  "potato": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 100, "k_kg_ha": 125, "source": "CPRI / UHS Bagalkot PoP", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 120, "p_kg_ha": 80, "k_kg_ha": 100, "source": "UHS Bagalkot PoP", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 90, "p_kg_ha": 60, "k_kg_ha": 75, "source": "UHS Bagalkot PoP", "year": 2025, "verified": true }
+  },
+  "paddy": {
+    "low": { "n_kg_ha": 125, "p_kg_ha": 63, "k_kg_ha": 63, "source": "UAS Dharwad / Mandya Rice PoP", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 50, "source": "UAS Dharwad / Mandya Rice PoP", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 75, "p_kg_ha": 38, "k_kg_ha": 38, "source": "UAS Dharwad / Mandya Rice PoP", "year": 2025, "verified": true }
+  },
+  "maize": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 75, "k_kg_ha": 50, "source": "UAS Dharwad Irrigated Maize PoP", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 120, "p_kg_ha": 60, "k_kg_ha": 40, "source": "UAS Dharwad Irrigated Maize PoP", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 90, "p_kg_ha": 45, "k_kg_ha": 30, "source": "UAS Dharwad Irrigated Maize PoP", "year": 2025, "verified": true }
+  },
+  "cotton": {
+    "low": { "n_kg_ha": 125, "p_kg_ha": 63, "k_kg_ha": 63, "source": "UAS Dharwad Hybrid Cotton PoP", "year": 2025, "verified": true },
+    "medium": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 50, "source": "UAS Dharwad Hybrid Cotton PoP", "year": 2025, "verified": true },
+    "high": { "n_kg_ha": 75, "p_kg_ha": 38, "k_kg_ha": 38, "source": "UAS Dharwad Hybrid Cotton PoP", "year": 2025, "verified": true }
+  },
+  "banana": {
+    "low": { "n_kg_ha": 250, "p_kg_ha": 75, "k_kg_ha": 375, "source": "IIHR / NRCB Trichy Indicative Scale", "year": 2025, "verified": false },
+    "medium": { "n_kg_ha": 200, "p_kg_ha": 60, "k_kg_ha": 300, "source": "IIHR / NRCB Trichy PoP", "year": 2025, "verified": false },
+    "high": { "n_kg_ha": 150, "p_kg_ha": 45, "k_kg_ha": 225, "source": "IIHR / NRCB Trichy Indicative Scale", "year": 2025, "verified": false }
+  },
+  "turmeric": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 75, "k_kg_ha": 150, "source": "UHS Bagalkot / IISR Indicative", "year": 2025, "verified": false },
+    "medium": { "n_kg_ha": 120, "p_kg_ha": 60, "k_kg_ha": 120, "source": "UHS Bagalkot / IISR Indicative", "year": 2025, "verified": false },
+    "high": { "n_kg_ha": 90, "p_kg_ha": 45, "k_kg_ha": 90, "source": "UHS Bagalkot / IISR Indicative", "year": 2025, "verified": false }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "cached_district_weather_snapshot",
+  "attribution": "Baseline district climate snapshot (Open-Meteo fallback)",
+  "districts": {
+    "Dharwad": {
+      "lat": 15.4589,
+      "lng": 75.0078,
+      "temp_min_c": 18.2,
+      "temp_max_c": 29.8,
+      "humidity_pct": 64.0,
+      "rain_mm_24h": 0.4,
+      "rain_prob_12h_pct": 15.0,
+      "rain_prob_72h_pct": 25.0,
+      "et0_mm_day": 3.8,
+      "soil_moisture_0_27cm": 0.24
+    },
+    "Belagavi": {
+      "lat": 15.8497,
+      "lng": 74.4977,
+      "temp_min_c": 17.5,
+      "temp_max_c": 28.9,
+      "humidity_pct": 68.0,
+      "rain_mm_24h": 1.2,
+      "rain_prob_12h_pct": 22.0,
+      "rain_prob_72h_pct": 35.0,
+      "et0_mm_day": 3.6,
+      "soil_moisture_0_27cm": 0.27
+    },
+    "Kolar": {
+      "lat": 13.1367,
+      "lng": 78.1292,
+      "temp_min_c": 17.0,
+      "temp_max_c": 27.6,
+      "humidity_pct": 61.0,
+      "rain_mm_24h": 0.8,
+      "rain_prob_12h_pct": 18.0,
+      "rain_prob_72h_pct": 30.0,
+      "et0_mm_day": 3.9,
+      "soil_moisture_0_27cm": 0.21
+    },
+    "Bengaluru": {
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "temp_min_c": 17.4,
+      "temp_max_c": 27.2,
+      "humidity_pct": 63.0,
+      "rain_mm_24h": 1.0,
+      "rain_prob_12h_pct": 20.0,
+      "rain_prob_72h_pct": 32.0,
+      "et0_mm_day": 3.7,
+      "soil_moisture_0_27cm": 0.23
+    },
+    "Gadag": {
+      "lat": 15.4315,
+      "lng": 75.6355,
+      "temp_min_c": 18.8,
+      "temp_max_c": 30.4,
+      "humidity_pct": 56.0,
+      "rain_mm_24h": 0.0,
+      "rain_prob_12h_pct": 10.0,
+      "rain_prob_72h_pct": 18.0,
+      "et0_mm_day": 4.2,
+      "soil_moisture_0_27cm": 0.19
+    },
+    "Haveri": {
+      "lat": 14.7951,
+      "lng": 75.3991,
+      "temp_min_c": 18.0,
+      "temp_max_c": 29.5,
+      "humidity_pct": 62.0,
+      "rain_mm_24h": 0.5,
+      "rain_prob_12h_pct": 16.0,
+      "rain_prob_72h_pct": 28.0,
+      "et0_mm_day": 3.9,
+      "soil_moisture_0_27cm": 0.23
+    },
+    "Koppal": {
+      "lat": 15.3456,
+      "lng": 76.1543,
+      "temp_min_c": 19.2,
+      "temp_max_c": 31.0,
+      "humidity_pct": 52.0,
+      "rain_mm_24h": 0.0,
+      "rain_prob_12h_pct": 8.0,
+      "rain_prob_72h_pct": 15.0,
+      "et0_mm_day": 4.4,
+      "soil_moisture_0_27cm": 0.18
+    },
+    "Hassan": {
+      "lat": 13.0068,
+      "lng": 76.0996,
+      "temp_min_c": 16.5,
+      "temp_max_c": 26.8,
+      "humidity_pct": 70.0,
+      "rain_mm_24h": 1.6,
+      "rain_prob_12h_pct": 25.0,
+      "rain_prob_72h_pct": 40.0,
+      "et0_mm_day": 3.5,
+      "soil_moisture_0_27cm": 0.28
+    }
+  }
+}

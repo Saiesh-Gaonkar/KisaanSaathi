@@ -1,0 +1,12 @@
+{
+  "HR_KNL": {
+    "kharif": { "avg_rain_mm_month": 170.0, "avg_temp_min_c": 25.2, "avg_temp_max_c": 34.4, "avg_humidity_pct": 74.0, "avg_et0_mm_day": 4.7, "source": "CSSRI / IIWBR Agromet Normal (Karnal)", "year": 2025, "verified": true },
+    "rabi": { "avg_rain_mm_month": 20.0, "avg_temp_min_c": 9.0, "avg_temp_max_c": 23.2, "avg_humidity_pct": 66.0, "avg_et0_mm_day": 2.8, "source": "CSSRI / IIWBR Agromet Normal (Karnal)", "year": 2025, "verified": true },
+    "summer": { "avg_rain_mm_month": 24.0, "avg_temp_min_c": 22.5, "avg_temp_max_c": 39.0, "avg_humidity_pct": 38.0, "avg_et0_mm_day": 6.7, "source": "CSSRI / IIWBR Agromet Normal (Karnal)", "year": 2025, "verified": true }
+  },
+  "HR_HSR": {
+    "kharif": { "avg_rain_mm_month": 105.0, "avg_temp_min_c": 25.8, "avg_temp_max_c": 36.2, "avg_humidity_pct": 62.0, "avg_et0_mm_day": 5.5, "source": "Indicative CCSHAU Normal (Hisar)", "year": 2025, "verified": false },
+    "rabi": { "avg_rain_mm_month": 14.0, "avg_temp_min_c": 7.8, "avg_temp_max_c": 23.8, "avg_humidity_pct": 58.0, "avg_et0_mm_day": 3.0, "source": "Indicative CCSHAU Normal (Hisar)", "year": 2025, "verified": false },
+    "summer": { "avg_rain_mm_month": 18.0, "avg_temp_min_c": 23.0, "avg_temp_max_c": 41.0, "avg_humidity_pct": 32.0, "avg_et0_mm_day": 7.4, "source": "Indicative CCSHAU Normal (Hisar)", "year": 2025, "verified": false }
+  }
+}

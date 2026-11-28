@@ -1,0 +1,16 @@
+{
+  "state_code": "HR",
+  "state_name": "Haryana",
+  "local_area_unit": "killa",
+  "bigha_to_acre": 0.625,
+  "maund_to_qtl": 0.40,
+  "supported_languages": ["hi", "pa", "en"],
+  "electricity_schedule_windows": [
+    { "name": "morning_ap_feeder", "start": "05:30", "end": "11:00", "start_hour": 5, "end_hour": 11 },
+    { "name": "evening_ap_feeder", "start": "17:00", "end": "21:00", "start_hour": 17, "end_hour": 21 }
+  ],
+  "default_mandi_fee_mode": "passthrough_estimate",
+  "kvk_helpline": "1800-180-1551",
+  "source": "Haryana Dept. of Agriculture & UHBVN/DHBVN Agricultural Feeder Schedule",
+  "verified": true
+}

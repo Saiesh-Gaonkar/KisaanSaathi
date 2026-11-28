@@ -24,7 +24,7 @@ def create_market_intelligence_agent(llm) -> Agent:
     Factory function that creates the Market Intelligence Agent.
 
     Args:
-        llm: A CrewAI-compatible LLM instance (e.g., Gemini via LiteLLM).
+        llm: A native CrewAI GeminiCompletion LLM instance (thinking_level="medium").
 
     Returns:
         A configured CrewAI Agent.
@@ -79,11 +79,10 @@ def create_market_intelligence_task(
             "Just gather and organize the raw market data."
         ),
         expected_output=(
-            "A JSON object with two keys:\n"
-            "- 'modal_prices': dict of mandi names to their modal prices for this crop\n"
-            "- 'eligible_bids': list of bid objects that passed the trust filter, "
-            "each containing bid_id, buyer_id, buyer_name, offered_price_per_qtl, "
-            "delivery_term, and buyer_trust_snapshot"
+            "A JSON object with three keys:\n"
+            "- 'modal_prices': full ToolResponse from Get Modal Prices including mandis, glut_detected, max_wow_drop_pct, and mandi_fee_schedule\n"
+            "- 'eligible_bids': list of bid objects that passed the trust & floor filters\n"
+            "- 'rejected_bids': list of filtered-out bids with explicit rejection reasons"
         ),
         agent=agent,
     )

@@ -1,0 +1,15 @@
+{
+  "name": "kisaansaathi-security-rules-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore \"node --test firestore_rules.test.mjs\""
+  },
+  "dependencies": {
+    "@firebase/rules-unit-testing": "^4.0.0",
+    "firebase": "^11.4.0"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.37.0"
+  }
+}

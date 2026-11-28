@@ -1,0 +1,50 @@
+{
+  "HR_KNL": {
+    "district": "Karnal",
+    "soil_type": "alluvial",
+    "texture_class": "clay_loam",
+    "ph": 7.7,
+    "ec_ds_m": 0.40,
+    "oc_pct": 0.48,
+    "n_kg_ha": 218.0,
+    "p_kg_ha": 23.0,
+    "k_kg_ha": 275.0,
+    "s_ppm": 12.5,
+    "zn_ppm": 0.60,
+    "fe_ppm": 4.6,
+    "b_ppm": 0.54,
+    "mn_ppm": 5.0,
+    "cu_ppm": 1.2,
+    "source": "CSSRI / CCSHAU / SHC Cycle IV Karnal District Benchmark",
+    "year": 2025,
+    "verified": true
+  },
+  "HR_HSR": {
+    "district": "Hisar",
+    "soil_type": "alluvial",
+    "texture_class": "sandy_loam",
+    "ph": 8.0,
+    "ec_ds_m": 0.55,
+    "oc_pct": 0.36,
+    "n_kg_ha": 185.0,
+    "p_kg_ha": 19.0,
+    "k_kg_ha": 295.0,
+    "source": "Indicative District SHC Baseline — Haryana Cycle IV",
+    "year": 2025,
+    "verified": false
+  },
+  "HR_SRS": {
+    "district": "Sirsa",
+    "soil_type": "alluvial",
+    "texture_class": "sandy_loam",
+    "ph": 8.2,
+    "ec_ds_m": 0.60,
+    "oc_pct": 0.32,
+    "n_kg_ha": 175.0,
+    "p_kg_ha": 17.5,
+    "k_kg_ha": 305.0,
+    "source": "Indicative District SHC Baseline — Haryana Cycle IV",
+    "year": 2025,
+    "verified": false
+  }
+}

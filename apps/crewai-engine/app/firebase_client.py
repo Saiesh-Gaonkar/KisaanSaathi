@@ -10,7 +10,7 @@ from __future__ import annotations
 import os
 
 import firebase_admin
-from firebase_admin import auth, credentials, firestore
+from firebase_admin import app_check, auth, credentials, firestore
 from google.cloud.firestore_v1.client import Client as FirestoreClient
 
 
@@ -49,3 +49,9 @@ def verify_id_token(token: str) -> dict:
     """
     _initialize()
     return auth.verify_id_token(token, clock_skew_seconds=10)
+
+
+def verify_app_check_token(token: str) -> dict:
+    """Verify a Firebase App Check token via Admin SDK."""
+    _initialize()
+    return dict(app_check.verify_token(token))

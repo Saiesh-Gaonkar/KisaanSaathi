@@ -35,3 +35,9 @@ kisaansaathi-28cec-firebase-adminsdk-*.json
 .DS_Store
 Thumbs.db
 *.log
+
+test-results/
+playwright-report/
+blob-report/
+
+.firebase/

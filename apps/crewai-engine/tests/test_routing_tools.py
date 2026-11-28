@@ -6,6 +6,7 @@ without requiring external APIs or Firestore.
 """
 
 import json
+from datetime import datetime, timedelta, timezone
 from unittest.mock import patch
 
 import pytest
@@ -13,7 +14,10 @@ import pytest
 from app.tools.routing_tools import (
     _extract_city_name,
     _local_matrix_distance,
+    encode_geohash,
     get_decay_rate,
+    haversine_km,
+    is_route_eligible_for_batch,
 )
 
 
@@ -36,6 +40,11 @@ class TestLocalDistanceMatrix:
         result = _local_matrix_distance("Mumbai", "Delhi")
         assert "error" in result
         assert result["distance_km"] == 0.0
+
+    def test_mandi_suffix_and_city_aliases(self):
+        result = _local_matrix_distance("Hubballi APMC", "Bangalore APMC Mandi")
+        assert result["distance_km"] == 412.0
+        assert result["source"] == "local_matrix"
 
 
 class TestCityNameExtraction:
@@ -70,3 +79,36 @@ class TestDecayRate:
         result = json.loads(get_decay_rate.run(crop="Mango"))
         assert result["shrinkage_rate_percent"] == 1.0
         assert result["source"] == "default_fallback"
+
+
+class TestSpatialAndTemporalRouteMatching:
+    """Test v3.0 geohash, 40 km proximity, and temporal window matching."""
+
+    def test_geohash_and_haversine(self):
+        gh = encode_geohash(15.3647, 75.1240, precision=5)
+        assert len(gh) == 5
+        # Hubballi to Dharwad is ~20 km (< 40 km)
+        assert haversine_km(15.3647, 75.1240, 15.4589, 75.0078) < 40.0
+
+    def test_40km_and_time_window_filtering(self):
+        now = datetime.now(timezone.utc)
+        batch_loc = {"lat": 15.3647, "lng": 75.1240}  # Hubballi
+        dest_loc = {"lat": 15.8497, "lng": 74.4977}   # Belagavi
+
+        valid_route = {
+            "status": "AVAILABLE",
+            "available_from": now - timedelta(hours=1),
+            "available_until": now + timedelta(hours=12),
+            "origin_location": {"lat": 15.4589, "lng": 75.0078},       # Dharwad (~16 km from Hubballi)
+            "destination_location": {"lat": 15.85, "lng": 74.50},
+            "is_demo": False,
+        }
+        assert is_route_eligible_for_batch(valid_route, batch_loc, dest_loc, batch_is_demo=False, now=now) is True
+
+        # Expired route rejected
+        expired = dict(valid_route, available_until=now - timedelta(minutes=5))
+        assert is_route_eligible_for_batch(expired, batch_loc, dest_loc, batch_is_demo=False, now=now) is False
+
+        # Origin > 40 km away (Bengaluru) rejected
+        far_origin = dict(valid_route, origin_location={"lat": 12.9716, "lng": 77.5946})
+        assert is_route_eligible_for_batch(far_origin, batch_loc, dest_loc, batch_is_demo=False, now=now) is False

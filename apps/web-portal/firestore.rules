@@ -1,71 +1,508 @@
 rules_version = '2';
+
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Helper functions
-    function isAuthenticated() {
+    // ──────────────────────────────────────────────
+    // Helper Functions (KisaanSaathi v3.0)
+    // ──────────────────────────────────────────────
+    function isSignedIn() {
       return request.auth != null;
     }
 
+    function isNonAnonymous() {
+      return isSignedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous';
+    }
+
     function isOwner(userId) {
-      return isAuthenticated() && request.auth.uid == userId;
+      return isNonAnonymous() && request.auth.uid == userId;
     }
 
-    // Users Collection
+    function isDemoOwnerCreate() {
+      return isSignedIn()
+        && request.resource.data.is_demo == true
+        && request.resource.data.demo_owner_uid == request.auth.uid;
+    }
+
+    function isDemoOwnerExisting() {
+      return isSignedIn()
+        && resource != null
+        && resource.data.is_demo == true
+        && resource.data.demo_owner_uid == request.auth.uid;
+    }
+
+    function canReadPublicOrOwnDemo() {
+      return (isNonAnonymous() && (resource == null || resource.data.is_demo == false))
+        || isDemoOwnerExisting();
+    }
+
+    function validDateString(s) {
+      return s is string && s.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function validCropId(cropId) {
+      return cropId in [
+        'tomato', 'onion', 'green_chilli', 'potato',
+        'paddy', 'maize', 'cotton', 'banana', 'turmeric',
+        'wheat', 'mustard', 'bajra', 'gram'
+      ];
+    }
+
+    function validLocation(loc) {
+      return loc is map
+        && loc.keys().hasOnly([
+            'state_code', 'state', 'district_code', 'district', 'taluk',
+            'village', 'pincode', 'nearest_mandi_id', 'formatted_address',
+            'lat', 'lng', 'geohash', 'source'
+        ])
+        && loc.keys().hasAll([
+            'state_code', 'state', 'district_code', 'district',
+            'village', 'lat', 'lng', 'geohash', 'source'
+        ])
+        && loc.state_code in ['KA', 'MH', 'PB', 'HR', 'AP', 'TS', 'TN', 'KL', 'GA']
+        && loc.state is string && loc.district_code is string && loc.district is string
+        && loc.village is string && loc.geohash is string && loc.geohash.size() >= 4
+        && loc.source in ['gps', 'geocode', 'manual']
+        && loc.lat is number && loc.lat >= 6.5 && loc.lat <= 37.5
+        && loc.lng is number && loc.lng >= 68.0 && loc.lng <= 97.5
+        && (!('pincode' in loc) || loc.pincode == null || loc.pincode.matches('^[1-9][0-9]{5}$'));
+    }
+
+    // ──────────────────────────────────────────────
+    // 1. Users (Public Profile + Private PII + Plots)
+    // ──────────────────────────────────────────────
     match /users/{userId} {
-      // Authenticated users can read public profiles
-      allow read: if isAuthenticated();
-      // Only the user themselves can write/update their profile
-      allow write: if isOwner(userId);
+      allow read: if canReadPublicOrOwnDemo();
+
+      allow create: if ((isOwner(userId) && request.resource.data.is_demo == false && request.resource.data.demo_owner_uid == null)
+                        || isDemoOwnerCreate())
+                    && request.resource.data.keys().hasOnly([
+                        'uid', 'role', 'name', 'location', 'preferred_language',
+                        'user_status', 'trust_score', 'rating_sum', 'rating_count',
+                        'completed_deals_count', 'payment_defaults_count',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && request.resource.data.uid == userId
+                    && request.resource.data.role in ['farmer', 'wholesaler', 'transporter']
+                    && request.resource.data.name is string && request.resource.data.name.size() >= 2
+                    && request.resource.data.preferred_language in ['en', 'kn', 'hi', 'mr', 'pa']
+                    && request.resource.data.user_status == 'PROVISIONAL'
+                    && request.resource.data.trust_score == 3.5
+                    && request.resource.data.rating_sum == 0
+                    && request.resource.data.rating_count == 0
+                    && request.resource.data.completed_deals_count == 0
+                    && request.resource.data.payment_defaults_count == 0
+                    && request.resource.data.schema_version == '3.0'
+                    && request.resource.data.created_at == request.time
+                    && request.resource.data.updated_at == request.time
+                    && validLocation(request.resource.data.location);
+
+      allow update: if (isOwner(userId) || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                    && request.resource.data.keys().hasOnly([
+                        'uid', 'role', 'name', 'location', 'preferred_language',
+                        'user_status', 'trust_score', 'rating_sum', 'rating_count',
+                        'completed_deals_count', 'payment_defaults_count',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                        'uid', 'role', 'user_status', 'trust_score', 'rating_sum', 'rating_count',
+                        'completed_deals_count', 'payment_defaults_count',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                    ])
+                    && request.resource.data.preferred_language in ['en', 'kn', 'hi', 'mr', 'pa']
+                    && request.resource.data.updated_at == request.time
+                    && validLocation(request.resource.data.location);
+
+      allow delete: if isDemoOwnerExisting();
+
+      // Private PII subcollection: strictly owner-only; NO telegram_chat_id client writes
+      match /private/{docId} {
+        allow read: if docId == 'profile' && (
+          isOwner(userId) || isDemoOwnerExisting()
+        );
+
+        allow create: if docId == 'profile'
+                      && ((isOwner(userId) && request.resource.data.is_demo == false && request.resource.data.demo_owner_uid == null)
+                          || isDemoOwnerCreate())
+                      && request.resource.data.keys().hasOnly([
+                          'email', 'phone', 'soil_profile',
+                          'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                      ])
+                      && request.resource.data.schema_version == '3.0'
+                      && request.resource.data.created_at == request.time
+                      && request.resource.data.updated_at == request.time;
+
+        allow update: if docId == 'profile'
+                      && (isOwner(userId) || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                      && request.resource.data.keys().hasOnly([
+                          'email', 'phone', 'soil_profile',
+                          'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                      ])
+                      && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                          'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                      ])
+                      && request.resource.data.updated_at == request.time;
+
+        allow delete: if isDemoOwnerExisting();
+      }
+
+      // Farmer plots subcollection: owner/demo read & delete; ALL writes validated via FastAPI endpoints
+      // (blocks direct client manipulation of derived area_acres, geohash, state_code, district_code, last_irrigated_at, texture_class)
+      match /plots/{plotId} {
+        allow read: if isOwner(userId) || isDemoOwnerExisting();
+        allow create, update: if false;
+        allow delete: if isOwner(userId) || isDemoOwnerExisting();
+
+        // Verified irrigation log events: owner read-only, strictly server-written via FastAPI
+        match /irrigation_events/{eventId} {
+          allow read: if isOwner(userId) || isDemoOwnerExisting();
+          allow write: if false;
+        }
+      }
     }
 
-    // Inventory Batches Collection
+    // ──────────────────────────────────────────────
+    // 2. Inventory Batches + Private Terms + Simulation Subdocs
+    // ──────────────────────────────────────────────
     match /inventory_batches/{batchId} {
-      // Owner can read any of their own batches; other authenticated users can read LISTED_ACTIVE batches
-      allow read: if isAuthenticated() && (
-        resource.data.farmer_id == request.auth.uid ||
-        resource.data.status == "LISTED_ACTIVE" ||
-        resource.data.status == "MATCHED_IN_TRANSIT" ||
-        resource.data.status == "FULFILLED"
-      );
-      // Only the farmer can create/update their own batch
-      allow create: if isAuthenticated() && request.resource.data.farmer_id == request.auth.uid;
-      allow update: if isAuthenticated() && (
-        resource.data.farmer_id == request.auth.uid ||
-        // Allow status updates during deal booking
-        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'ai_recommendations'])
-      );
+      allow read: if canReadPublicOrOwnDemo();
+
+      allow create: if ((isNonAnonymous()
+                         && request.resource.data.farmer_id == request.auth.uid
+                         && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'farmer'
+                         && request.resource.data.is_demo == false
+                         && request.resource.data.demo_owner_uid == null)
+                        || (isDemoOwnerCreate()
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.farmer_id)).data.demo_owner_uid == request.auth.uid
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.farmer_id)).data.role == 'farmer'))
+                    && request.resource.data.keys().hasOnly([
+                        'batch_id', 'farmer_id', 'plot_id', 'crop_id', 'variety', 'custom_variety',
+                        'quantity_qtl', 'input_unit', 'lot_policy', 'harvest_date', 'location',
+                        'status', 'simulation_state', 'bid_count',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && request.resource.data.batch_id == batchId
+                    && validCropId(request.resource.data.crop_id)
+                    && request.resource.data.variety is string && request.resource.data.variety.size() >= 1
+                    && (request.resource.data.custom_variety == null || (request.resource.data.custom_variety is string && request.resource.data.custom_variety.size() <= 60))
+                    && request.resource.data.quantity_qtl is number && request.resource.data.quantity_qtl > 0
+                    && request.resource.data.input_unit in ['qtl', 'kg', 'ton', 'maund']
+                    && request.resource.data.lot_policy == 'WHOLE_LOT'
+                    && validDateString(request.resource.data.harvest_date)
+                    && validLocation(request.resource.data.location)
+                    && request.resource.data.status in ['DRAFT', 'PENDING_SIMULATION']
+                    && request.resource.data.simulation_state == 'IDLE'
+                    && request.resource.data.bid_count == 0
+                    && request.resource.data.schema_version == '3.0'
+                    && request.resource.data.created_at == request.time
+                    && request.resource.data.updated_at == request.time;
+
+      // Status is strictly server-only after creation; economic terms locked once out of DRAFT
+      allow update: if ((isNonAnonymous() && resource.data.farmer_id == request.auth.uid && resource.data.is_demo == false)
+                        || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                    && resource.data.status == 'DRAFT'
+                    && request.resource.data.keys().hasOnly([
+                        'batch_id', 'farmer_id', 'plot_id', 'crop_id', 'variety', 'custom_variety',
+                        'quantity_qtl', 'input_unit', 'lot_policy', 'harvest_date', 'location',
+                        'status', 'simulation_state', 'bid_count',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                        'batch_id', 'farmer_id', 'status', 'simulation_state', 'bid_count',
+                        'lot_policy', 'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                    ])
+                    && validCropId(request.resource.data.crop_id)
+                    && request.resource.data.quantity_qtl is number && request.resource.data.quantity_qtl > 0
+                    && validDateString(request.resource.data.harvest_date)
+                    && validLocation(request.resource.data.location)
+                    && request.resource.data.updated_at == request.time;
+
+      allow delete: if (isNonAnonymous()
+                        && resource.data.farmer_id == request.auth.uid
+                        && resource.data.is_demo == false
+                        && resource.data.status == 'DRAFT')
+                    || isDemoOwnerExisting();
+
+      // Farmer-only private terms (floor price + exact pickup GPS)
+      match /private/{docId} {
+        allow read: if docId == 'terms' && (
+          (isNonAnonymous() && resource != null && resource.data.farmer_id == request.auth.uid && resource.data.is_demo == false)
+          || isDemoOwnerExisting()
+        );
+
+        allow create: if docId == 'terms'
+                      && ((isNonAnonymous()
+                           && request.resource.data.farmer_id == request.auth.uid
+                           && request.resource.data.is_demo == false
+                           && request.resource.data.demo_owner_uid == null)
+                          || isDemoOwnerCreate())
+                      && request.resource.data.keys().hasOnly([
+                          'batch_id', 'farmer_id', 'floor_price_per_qtl', 'exact_pickup_location',
+                          'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                      ])
+                      && request.resource.data.batch_id == batchId
+                      && request.resource.data.farmer_id == getAfter(/databases/$(database)/documents/inventory_batches/$(batchId)).data.farmer_id
+                      && request.resource.data.floor_price_per_qtl is number
+                      && request.resource.data.floor_price_per_qtl >= 0
+                      && validLocation(request.resource.data.exact_pickup_location)
+                      && request.resource.data.schema_version == '3.0'
+                      && request.resource.data.created_at == request.time
+                      && request.resource.data.updated_at == request.time;
+
+        // Editable while parent batch is DRAFT or (PENDING_SIMULATION with bid_count == 0);
+        // strictly locked once LISTED_ACTIVE or bid_count > 0.
+        allow update: if docId == 'terms'
+                      && ((isNonAnonymous() && resource.data.farmer_id == request.auth.uid && resource.data.is_demo == false)
+                          || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                      && (get(/databases/$(database)/documents/inventory_batches/$(batchId)).data.status == 'DRAFT'
+                          || (get(/databases/$(database)/documents/inventory_batches/$(batchId)).data.status == 'PENDING_SIMULATION'
+                              && get(/databases/$(database)/documents/inventory_batches/$(batchId)).data.bid_count == 0))
+                      && request.resource.data.keys().hasOnly([
+                          'batch_id', 'farmer_id', 'floor_price_per_qtl', 'exact_pickup_location',
+                          'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                      ])
+                      && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                          'batch_id', 'farmer_id', 'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                      ])
+                      && request.resource.data.floor_price_per_qtl is number
+                      && request.resource.data.floor_price_per_qtl >= 0
+                      && validLocation(request.resource.data.exact_pickup_location)
+                      && request.resource.data.updated_at == request.time;
+
+        allow delete: if isDemoOwnerExisting();
+      }
+
+      // Farmer-only simulation audit history & latest advisory (100% server-written)
+      match /simulation_runs/{runId} {
+        allow read: if (isNonAnonymous() && resource != null && resource.data.farmer_id == request.auth.uid && resource.data.is_demo == false)
+                    || isDemoOwnerExisting();
+        allow write: if false;
+      }
+
+      match /advisory/{docId} {
+        allow read: if docId == 'latest' && (
+          (isNonAnonymous() && resource != null && resource.data.farmer_id == request.auth.uid && resource.data.is_demo == false)
+          || isDemoOwnerExisting()
+        );
+        allow write: if false;
+      }
     }
 
-    // Buyer Bids Collection
+    // ──────────────────────────────────────────────
+    // 3. Sealed Buyer Bids (buyer_bids/{bidId})
+    // ──────────────────────────────────────────────
     match /buyer_bids/{bidId} {
-      // Bidding wholesaler and batch-owning farmer can read the bid
-      allow read: if isAuthenticated();
-      // Wholesalers can create bids
-      allow create: if isAuthenticated() && request.resource.data.buyer_id == request.auth.uid;
-      // Status updates allowed for accepted/rejected flow
-      allow update: if isAuthenticated();
+      // Strictly sealed: ONLY bidder or batch farmer (real), or session demo_owner_uid (demo)
+      allow read: if (isNonAnonymous()
+                      && resource != null
+                      && resource.data.is_demo == false
+                      && (resource.data.buyer_id == request.auth.uid
+                          || resource.data.farmer_id == request.auth.uid))
+                  || isDemoOwnerExisting();
+
+      allow create: if ((isNonAnonymous()
+                         && request.resource.data.buyer_id == request.auth.uid
+                         && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'wholesaler'
+                         && request.resource.data.is_demo == false
+                         && request.resource.data.demo_owner_uid == null
+                         && get(/databases/$(database)/documents/inventory_batches/$(request.resource.data.batch_id)).data.is_demo == false)
+                        || (isDemoOwnerCreate()
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.buyer_id)).data.demo_owner_uid == request.auth.uid
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.buyer_id)).data.role == 'wholesaler'
+                            && get(/databases/$(database)/documents/inventory_batches/$(request.resource.data.batch_id)).data.is_demo == true
+                            && get(/databases/$(database)/documents/inventory_batches/$(request.resource.data.batch_id)).data.demo_owner_uid == request.auth.uid))
+                    && request.resource.data.keys().hasOnly([
+                        'bid_id', 'batch_id', 'farmer_id', 'buyer_id',
+                        'offered_price_per_qtl', 'delivery_term', 'delivery_location',
+                        'bid_revision', 'expires_at', 'status',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && request.resource.data.bid_id == bidId
+                    && request.resource.data.farmer_id == get(/databases/$(database)/documents/inventory_batches/$(request.resource.data.batch_id)).data.farmer_id
+                    && get(/databases/$(database)/documents/inventory_batches/$(request.resource.data.batch_id)).data.status == 'LISTED_ACTIVE'
+                    && request.resource.data.offered_price_per_qtl is number && request.resource.data.offered_price_per_qtl > 0
+                    && request.resource.data.delivery_term in ['EX_FARM', 'FOR_MANDI']
+                    && ((request.resource.data.delivery_term == 'EX_FARM' && request.resource.data.delivery_location == null)
+                        || (request.resource.data.delivery_term == 'FOR_MANDI' && validLocation(request.resource.data.delivery_location)))
+                    && request.resource.data.bid_revision == 0
+                    && request.resource.data.expires_at is timestamp && request.resource.data.expires_at > request.time
+                    && request.resource.data.status == 'OPEN'
+                    && request.resource.data.schema_version == '3.0'
+                    && request.resource.data.created_at == request.time
+                    && request.resource.data.updated_at == request.time;
+
+      // Max 3 revisions (blocks floor-price bisection); bidder may withdraw
+      allow update: if ((isNonAnonymous() && resource.data.buyer_id == request.auth.uid && resource.data.is_demo == false)
+                        || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                    && resource.data.status == 'OPEN'
+                    && request.resource.data.keys().hasOnly([
+                        'bid_id', 'batch_id', 'farmer_id', 'buyer_id',
+                        'offered_price_per_qtl', 'delivery_term', 'delivery_location',
+                        'bid_revision', 'expires_at', 'status',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                        'bid_id', 'batch_id', 'farmer_id', 'buyer_id',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                    ])
+                    && (
+                      (request.resource.data.status == 'WITHDRAWN'
+                       && request.resource.data.bid_revision == resource.data.bid_revision)
+                      || (request.resource.data.status == 'OPEN'
+                          && resource.data.bid_revision < 3
+                          && request.resource.data.bid_revision == resource.data.bid_revision + 1
+                          && request.resource.data.offered_price_per_qtl is number
+                          && request.resource.data.offered_price_per_qtl > 0
+                          && request.resource.data.delivery_term in ['EX_FARM', 'FOR_MANDI']
+                          && ((request.resource.data.delivery_term == 'EX_FARM' && request.resource.data.delivery_location == null)
+                              || (request.resource.data.delivery_term == 'FOR_MANDI' && validLocation(request.resource.data.delivery_location)))
+                          && request.resource.data.expires_at is timestamp
+                          && request.resource.data.expires_at > request.time)
+                    )
+                    && request.resource.data.updated_at == request.time;
+
+      allow delete: if isDemoOwnerExisting();
     }
 
-    // Transporter Routes Collection
+    // ──────────────────────────────────────────────
+    // 4. Transporter Routes (transporter_routes/{routeId})
+    // ──────────────────────────────────────────────
     match /transporter_routes/{routeId} {
-      // Everyone can read available routes; owner can read all their own
-      allow read: if isAuthenticated();
-      // Transporter can create their route
-      allow create: if isAuthenticated() && request.resource.data.transporter_id == request.auth.uid;
-      allow update: if isAuthenticated();
+      allow read: if canReadPublicOrOwnDemo();
+
+      allow create: if ((isNonAnonymous()
+                         && request.resource.data.transporter_id == request.auth.uid
+                         && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'transporter'
+                         && request.resource.data.is_demo == false
+                         && request.resource.data.demo_owner_uid == null)
+                        || (isDemoOwnerCreate()
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.transporter_id)).data.demo_owner_uid == request.auth.uid
+                            && get(/databases/$(database)/documents/users/$(request.resource.data.transporter_id)).data.role == 'transporter'))
+                    && request.resource.data.keys().hasOnly([
+                        'route_id', 'transporter_id', 'vehicle_type', 'capacity_qtl',
+                        'origin_location', 'destination_location', 'available_from', 'available_until',
+                        'declared_distance_km', 'tariff_per_km', 'is_backhaul', 'surcharges',
+                        'estimated_trip1_price', 'status', 'claimed_batch_id',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at', 'updated_at'
+                    ])
+                    && request.resource.data.route_id == routeId
+                    && request.resource.data.capacity_qtl is number && request.resource.data.capacity_qtl > 0
+                    && request.resource.data.declared_distance_km is number && request.resource.data.declared_distance_km > 0
+                    && request.resource.data.tariff_per_km is number && request.resource.data.tariff_per_km > 0
+                    && request.resource.data.is_backhaul is bool
+                    && request.resource.data.surcharges is map
+                    && request.resource.data.surcharges.keys().hasOnly(['cleaning_charge', 'labour_charge', 'maintenance_charge'])
+                    && request.resource.data.available_from is timestamp
+                    && request.resource.data.available_until is timestamp
+                    && request.resource.data.available_until > request.resource.data.available_from
+                    && request.resource.data.available_until > request.time
+                    && validLocation(request.resource.data.origin_location)
+                    && validLocation(request.resource.data.destination_location)
+                    && request.resource.data.status == 'AVAILABLE'
+                    && request.resource.data.claimed_batch_id == null
+                    && request.resource.data.schema_version == '3.0'
+                    && request.resource.data.created_at == request.time
+                    && request.resource.data.updated_at == request.time;
+
+      allow update: if ((isNonAnonymous() && resource.data.transporter_id == request.auth.uid && resource.data.is_demo == false)
+                        || (isDemoOwnerExisting() && isDemoOwnerCreate()))
+                    && resource.data.status == 'AVAILABLE'
+                    && request.resource.data.status == 'AVAILABLE'
+                    && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                        'route_id', 'transporter_id', 'status', 'claimed_batch_id',
+                        'is_demo', 'demo_owner_uid', 'schema_version', 'created_at'
+                    ])
+                    && request.resource.data.available_until > request.resource.data.available_from
+                    && validLocation(request.resource.data.origin_location)
+                    && validLocation(request.resource.data.destination_location)
+                    && request.resource.data.updated_at == request.time;
+
+      allow delete: if (isNonAnonymous()
+                        && resource.data.transporter_id == request.auth.uid
+                        && resource.data.is_demo == false
+                        && resource.data.status == 'AVAILABLE')
+                    || isDemoOwnerExisting();
     }
 
-    // Deals and Reviews Collection
+    // ──────────────────────────────────────────────
+    // 5. Deals & Isolated Secrets (100% FastAPI Written)
+    // ──────────────────────────────────────────────
     match /deals_and_reviews/{dealId} {
-      // Only parties involved in the deal can read or update
-      allow read, write: if isAuthenticated() && (
-        request.auth.uid == resource.data.farmer_id ||
-        request.auth.uid == resource.data.buyer_id ||
-        request.auth.uid == resource.data.transporter_id ||
-        // Or if creating a new deal where request user is the farmer
-        request.auth.uid == request.resource.data.farmer_id
-      );
+      allow read: if (isNonAnonymous()
+                      && resource != null
+                      && resource.data.is_demo == false
+                      && (request.auth.uid == resource.data.farmer_id
+                          || request.auth.uid == resource.data.buyer_id
+                          || request.auth.uid == resource.data.transporter_id))
+                  || isDemoOwnerExisting();
+
+      allow create, update: if false;
+      allow delete: if isDemoOwnerExisting();
+
+      // Isolated OTPs: verifier (hashes/attempts) is NEVER client-readable
+      match /secrets/{roleDoc} {
+        allow read: if roleDoc != 'verifier' && (
+          (isNonAnonymous()
+           && get(/databases/$(database)/documents/deals_and_reviews/$(dealId)).data.is_demo == false
+           && ((roleDoc == 'farmer' && request.auth.uid == get(/databases/$(database)/documents/deals_and_reviews/$(dealId)).data.farmer_id)
+               || (roleDoc == 'buyer' && request.auth.uid == get(/databases/$(database)/documents/deals_and_reviews/$(dealId)).data.buyer_id)))
+          || (isSignedIn()
+              && get(/databases/$(database)/documents/deals_and_reviews/$(dealId)).data.is_demo == true
+              && get(/databases/$(database)/documents/deals_and_reviews/$(dealId)).data.demo_owner_uid == request.auth.uid
+              && roleDoc in ['farmer', 'buyer'])
+        );
+        allow write: if false;
+      }
+    }
+
+    // ──────────────────────────────────────────────
+    // 6. Advisories, Disease Scans & Notifications (Owner Read, Server Write)
+    // ──────────────────────────────────────────────
+    match /advisories/{advisoryId} {
+      allow read: if (isNonAnonymous() && resource != null && resource.data.user_id == request.auth.uid && resource.data.is_demo == false)
+                  || isDemoOwnerExisting();
+      allow create, update: if false;
+      allow delete: if isDemoOwnerExisting();
+    }
+
+    match /disease_scans/{scanId} {
+      allow read: if (isNonAnonymous() && resource != null && resource.data.user_id == request.auth.uid && resource.data.is_demo == false)
+                  || isDemoOwnerExisting();
+      allow write: if false;
+    }
+
+    match /notifications/{notificationId} {
+      allow read: if (isNonAnonymous() && resource != null && resource.data.user_id == request.auth.uid && resource.data.is_demo == false)
+                  || isDemoOwnerExisting();
+      allow write: if false;
+    }
+
+    // ──────────────────────────────────────────────
+    // 7. Shared Non-PII Caches (Signed-In Read, Server Write)
+    // ──────────────────────────────────────────────
+    match /mandi_prices_cache/{docId} { allow read: if isSignedIn(); allow write: if false; }
+    match /weather_cache/{docId}      { allow read: if isSignedIn(); allow write: if false; }
+    match /soil_cache/{docId}         { allow read: if isSignedIn(); allow write: if false; }
+
+    // ──────────────────────────────────────────────
+    // 8. Server-Only Operational & Identity Collections
+    // ──────────────────────────────────────────────
+    match /telegram_links/{docId}      { allow read, write: if false; }
+    match /telegram_identities/{docId} { allow read, write: if false; }
+    match /advisor_sessions/{docId} {
+      allow read, write: if false;
+      match /turns/{turnId} {
+        allow read, write: if false;
+      }
+    }
+    match /rate_limits/{docId}         { allow read, write: if false; }
+    match /idempotency_keys/{docId}    { allow read, write: if false; }
+    match /audit_log/{docId}           { allow read, write: if false; }
+    match /config/{docId}              { allow read, write: if false; }
+
+    // Default Deny
+    match /{document=**} {
+      allow read, write: if false;
     }
   }
 }

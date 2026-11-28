@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "total": 3,
+  "records": [
+    {
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "market": "Hubballi",
+      "commodity": "Tomato",
+      "variety": "Hybrid",
+      "arrival_date": "25/11/2026",
+      "min_price": "1800",
+      "max_price": "2450",
+      "modal_price": "2150"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Dharwad",
+      "market": "Dharwad",
+      "commodity": "Tomato",
+      "variety": "Nati",
+      "arrival_date": "25/11/2026",
+      "min_price": "1750",
+      "max_price": "2350",
+      "modal_price": "2080"
+    },
+    {
+      "state": "Karnataka",
+      "district": "Kolar",
+      "market": "Kolar",
+      "commodity": "Tomato",
+      "variety": "Local",
+      "arrival_date": "25/11/2026",
+      "min_price": "1550",
+      "max_price": "2200",
+      "modal_price": "1900"
+    }
+  ]
+}

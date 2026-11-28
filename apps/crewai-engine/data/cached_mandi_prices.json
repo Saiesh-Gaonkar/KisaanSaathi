@@ -1,16 +1,105 @@
 {
-  "Tomato": {
-    "Hubballi": { "modal_price": 2100, "last_updated": "2026-09-20" },
-    "Belagavi": { "modal_price": 1950, "last_updated": "2026-09-20" },
-    "Dharwad": { "modal_price": 2050, "last_updated": "2026-09-20" }
-  },
-  "Onion": {
-    "Hubballi": { "modal_price": 1800, "last_updated": "2026-09-20" },
-    "Belagavi": { "modal_price": 1750, "last_updated": "2026-09-20" },
-    "Dharwad": { "modal_price": 1850, "last_updated": "2026-09-20" }
-  },
-  "Potato": {
-    "Hubballi": { "modal_price": 1400, "last_updated": "2026-09-20" },
-    "Belagavi": { "modal_price": 1350, "last_updated": "2026-09-20" }
+  "schema_version": "2.1",
+  "source": "cached_mandi_prices_agmarknet_snapshot",
+  "fetched_at": "2026-11-26T00:00:00Z",
+  "crops": {
+    "tomato": {
+      "agmarknet_name": "Tomato",
+      "mandis": {
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 2100.0, "min_price": 1750.0, "max_price": 2400.0, "prev_week_modal_price": 2200.0, "week_over_week_pct_change": -4.55, "last_updated": "2026-11-25" },
+        "Belagavi": { "state": "Karnataka", "district": "Belagavi", "lat": 15.8497, "lng": 74.4977, "modal_price": 1950.0, "min_price": 1650.0, "max_price": 2250.0, "prev_week_modal_price": 2100.0, "week_over_week_pct_change": -7.14, "last_updated": "2026-11-25" },
+        "Dharwad": { "state": "Karnataka", "district": "Dharwad", "lat": 15.4589, "lng": 75.0078, "modal_price": 2050.0, "min_price": 1700.0, "max_price": 2300.0, "prev_week_modal_price": 2150.0, "week_over_week_pct_change": -4.65, "last_updated": "2026-11-25" },
+        "Kolar": { "state": "Karnataka", "district": "Kolar", "lat": 13.1367, "lng": 78.1292, "modal_price": 1850.0, "min_price": 1500.0, "max_price": 2200.0, "prev_week_modal_price": 2450.0, "week_over_week_pct_change": -24.49, "last_updated": "2026-11-25" },
+        "Bengaluru": { "state": "Karnataka", "district": "Bengaluru Urban", "lat": 12.9716, "lng": 77.5946, "modal_price": 2250.0, "min_price": 1900.0, "max_price": 2600.0, "prev_week_modal_price": 2350.0, "week_over_week_pct_change": -4.26, "last_updated": "2026-11-25" }
+      }
+    },
+    "onion": {
+      "agmarknet_name": "Onion",
+      "mandis": {
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 1800.0, "min_price": 1450.0, "max_price": 2150.0, "prev_week_modal_price": 2400.0, "week_over_week_pct_change": -25.00, "last_updated": "2026-11-25" },
+        "Belagavi": { "state": "Karnataka", "district": "Belagavi", "lat": 15.8497, "lng": 74.4977, "modal_price": 1750.0, "min_price": 1400.0, "max_price": 2100.0, "prev_week_modal_price": 2250.0, "week_over_week_pct_change": -22.22, "last_updated": "2026-11-25" },
+        "Dharwad": { "state": "Karnataka", "district": "Dharwad", "lat": 15.4589, "lng": 75.0078, "modal_price": 1850.0, "min_price": 1500.0, "max_price": 2200.0, "prev_week_modal_price": 2350.0, "week_over_week_pct_change": -21.28, "last_updated": "2026-11-25" },
+        "Gadag": { "state": "Karnataka", "district": "Gadag", "lat": 15.4315, "lng": 75.6355, "modal_price": 1900.0, "min_price": 1600.0, "max_price": 2250.0, "prev_week_modal_price": 2000.0, "week_over_week_pct_change": -5.00, "last_updated": "2026-11-25" },
+        "Bengaluru": { "state": "Karnataka", "district": "Bengaluru Urban", "lat": 12.9716, "lng": 77.5946, "modal_price": 2200.0, "min_price": 1850.0, "max_price": 2550.0, "prev_week_modal_price": 2300.0, "week_over_week_pct_change": -4.35, "last_updated": "2026-11-25" }
+      }
+    },
+    "green_chilli": {
+      "agmarknet_name": "Green Chilli",
+      "mandis": {
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 3600.0, "min_price": 3100.0, "max_price": 4100.0, "prev_week_modal_price": 3700.0, "week_over_week_pct_change": -2.70, "last_updated": "2026-11-25" },
+        "Belagavi": { "state": "Karnataka", "district": "Belagavi", "lat": 15.8497, "lng": 74.4977, "modal_price": 3450.0, "min_price": 3000.0, "max_price": 3950.0, "prev_week_modal_price": 3600.0, "week_over_week_pct_change": -4.17, "last_updated": "2026-11-25" },
+        "Haveri": { "state": "Karnataka", "district": "Haveri", "lat": 14.7951, "lng": 75.3991, "modal_price": 3750.0, "min_price": 3300.0, "max_price": 4200.0, "prev_week_modal_price": 3800.0, "week_over_week_pct_change": -1.32, "last_updated": "2026-11-25" }
+      }
+    },
+    "potato": {
+      "agmarknet_name": "Potato",
+      "mandis": {
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 1400.0, "min_price": 1200.0, "max_price": 1650.0, "prev_week_modal_price": 1450.0, "week_over_week_pct_change": -3.45, "last_updated": "2026-11-25" },
+        "Belagavi": { "state": "Karnataka", "district": "Belagavi", "lat": 15.8497, "lng": 74.4977, "modal_price": 1350.0, "min_price": 1150.0, "max_price": 1600.0, "prev_week_modal_price": 1400.0, "week_over_week_pct_change": -3.57, "last_updated": "2026-11-25" },
+        "Bengaluru": { "state": "Karnataka", "district": "Bengaluru Urban", "lat": 12.9716, "lng": 77.5946, "modal_price": 1600.0, "min_price": 1400.0, "max_price": 1850.0, "prev_week_modal_price": 1620.0, "week_over_week_pct_change": -1.23, "last_updated": "2026-11-25" }
+      }
+    },
+    "paddy": {
+      "agmarknet_name": "Paddy(Dhan)(Common)",
+      "mandis": {
+        "Koppal": { "state": "Karnataka", "district": "Koppal", "lat": 15.3456, "lng": 76.1543, "modal_price": 2350.0, "min_price": 2200.0, "max_price": 2550.0, "prev_week_modal_price": 2320.0, "week_over_week_pct_change": 1.29, "last_updated": "2026-11-25" },
+        "Davanagere": { "state": "Karnataka", "district": "Davanagere", "lat": 14.4644, "lng": 75.9218, "modal_price": 2400.0, "min_price": 2250.0, "max_price": 2650.0, "prev_week_modal_price": 2380.0, "week_over_week_pct_change": 0.84, "last_updated": "2026-11-25" }
+      }
+    },
+    "maize": {
+      "agmarknet_name": "Maize",
+      "mandis": {
+        "Haveri": { "state": "Karnataka", "district": "Haveri", "lat": 14.7951, "lng": 75.3991, "modal_price": 2150.0, "min_price": 1950.0, "max_price": 2350.0, "prev_week_modal_price": 2180.0, "week_over_week_pct_change": -1.38, "last_updated": "2026-11-25" },
+        "Davanagere": { "state": "Karnataka", "district": "Davanagere", "lat": 14.4644, "lng": 75.9218, "modal_price": 2200.0, "min_price": 2000.0, "max_price": 2400.0, "prev_week_modal_price": 2220.0, "week_over_week_pct_change": -0.90, "last_updated": "2026-11-25" }
+      }
+    },
+    "cotton": {
+      "agmarknet_name": "Cotton",
+      "mandis": {
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 7100.0, "min_price": 6600.0, "max_price": 7550.0, "prev_week_modal_price": 7200.0, "week_over_week_pct_change": -1.39, "last_updated": "2026-11-25" },
+        "Gadag": { "state": "Karnataka", "district": "Gadag", "lat": 15.4315, "lng": 75.6355, "modal_price": 7250.0, "min_price": 6750.0, "max_price": 7650.0, "prev_week_modal_price": 7300.0, "week_over_week_pct_change": -0.68, "last_updated": "2026-11-25" }
+      }
+    },
+    "banana": {
+      "agmarknet_name": "Banana",
+      "mandis": {
+        "Bengaluru": { "state": "Karnataka", "district": "Bengaluru Urban", "lat": 12.9716, "lng": 77.5946, "modal_price": 2800.0, "min_price": 2400.0, "max_price": 3400.0, "prev_week_modal_price": 2850.0, "week_over_week_pct_change": -1.75, "last_updated": "2026-11-25" },
+        "Hubballi": { "state": "Karnataka", "district": "Dharwad", "lat": 15.3647, "lng": 75.1240, "modal_price": 2500.0, "min_price": 2100.0, "max_price": 2950.0, "prev_week_modal_price": 2600.0, "week_over_week_pct_change": -3.85, "last_updated": "2026-11-25" }
+      }
+    },
+    "turmeric": {
+      "agmarknet_name": "Turmeric",
+      "mandis": {
+        "Belagavi": { "state": "Karnataka", "district": "Belagavi", "lat": 15.8497, "lng": 74.4977, "modal_price": 12800.0, "min_price": 11500.0, "max_price": 14200.0, "prev_week_modal_price": 13000.0, "week_over_week_pct_change": -1.54, "last_updated": "2026-11-25" },
+        "Gadag": { "state": "Karnataka", "district": "Gadag", "lat": 15.4315, "lng": 75.6355, "modal_price": 12500.0, "min_price": 11200.0, "max_price": 13900.0, "prev_week_modal_price": 12650.0, "week_over_week_pct_change": -1.19, "last_updated": "2026-11-25" }
+      }
+    },
+    "wheat": {
+      "agmarknet_name": "Wheat",
+      "mandis": {
+        "Khanna": { "state": "Punjab", "district": "Ludhiana", "lat": 30.7056, "lng": 76.2222, "modal_price": 2560.0, "min_price": 2480.0, "max_price": 2640.0, "prev_week_modal_price": 2540.0, "week_over_week_pct_change": 0.79, "last_updated": "2026-11-25" },
+        "Jagraon": { "state": "Punjab", "district": "Ludhiana", "lat": 30.7885, "lng": 75.4750, "modal_price": 2585.0, "min_price": 2500.0, "max_price": 2660.0, "prev_week_modal_price": 2560.0, "week_over_week_pct_change": 0.98, "last_updated": "2026-11-25" },
+        "Ludhiana": { "state": "Punjab", "district": "Ludhiana", "lat": 30.9010, "lng": 75.8573, "modal_price": 2550.0, "min_price": 2475.0, "max_price": 2620.0, "prev_week_modal_price": 2530.0, "week_over_week_pct_change": 0.79, "last_updated": "2026-11-25" }
+      }
+    },
+    "mustard": {
+      "agmarknet_name": "Mustard",
+      "mandis": {
+        "Karnal": { "state": "Haryana", "district": "Karnal", "lat": 29.6857, "lng": 76.9905, "modal_price": 6200.0, "min_price": 6000.0, "max_price": 6350.0, "prev_week_modal_price": 6150.0, "week_over_week_pct_change": 0.81, "last_updated": "2026-11-25" },
+        "Hisar": { "state": "Haryana", "district": "Hisar", "lat": 29.1492, "lng": 75.7217, "modal_price": 6180.0, "min_price": 5950.0, "max_price": 6300.0, "prev_week_modal_price": 6140.0, "week_over_week_pct_change": 0.65, "last_updated": "2026-11-25" }
+      }
+    },
+    "gram": {
+      "agmarknet_name": "Gram",
+      "mandis": {
+        "Ludhiana": { "state": "Punjab", "district": "Ludhiana", "lat": 30.9010, "lng": 75.8573, "modal_price": 5700.0, "min_price": 5500.0, "max_price": 5800.0, "prev_week_modal_price": 5650.0, "week_over_week_pct_change": 0.88, "last_updated": "2026-11-25" }
+      }
+    },
+    "bajra": {
+      "agmarknet_name": "Bajra(Pearl Millet/Cumbu)",
+      "mandis": {
+        "Hisar": { "state": "Haryana", "district": "Hisar", "lat": 29.1492, "lng": 75.7217, "modal_price": 2650.0, "min_price": 2500.0, "max_price": 2780.0, "prev_week_modal_price": 2620.0, "week_over_week_pct_change": 1.15, "last_updated": "2026-11-25" }
+      }
+    }
   }
 }

@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "description": "State NPK fertilizer recommendations (kg/ha) by crop and ICAR nutrient rating class for Punjab.",
+    "source": "PAU Ludhiana Package of Practices (Kharif & Rabi 2026)",
+    "year": 2026,
+    "version": "2.5A"
+  },
+  "wheat": {
+    "low": { "n_kg_ha": 155, "p_kg_ha": 75, "k_kg_ha": 50, "source": "PAU Rabi Package of Practices 2025-26", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 125, "p_kg_ha": 60, "k_kg_ha": 30, "source": "PAU Rabi Package of Practices 2025-26", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 95, "p_kg_ha": 45, "k_kg_ha": 0, "source": "PAU Rabi Package of Practices 2025-26", "year": 2026, "verified": true }
+  },
+  "paddy": {
+    "low": { "n_kg_ha": 130, "p_kg_ha": 40, "k_kg_ha": 40, "source": "PAU Kharif Package of Practices 2026", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 105, "p_kg_ha": 30, "k_kg_ha": 30, "source": "PAU Kharif Package of Practices 2026", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 80, "p_kg_ha": 0, "k_kg_ha": 0, "source": "PAU Kharif Package of Practices 2026", "year": 2026, "verified": true }
+  },
+  "mustard": {
+    "low": { "n_kg_ha": 125, "p_kg_ha": 45, "k_kg_ha": 30, "source": "PAU Rabi Oilseeds Package 2025-26", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 100, "p_kg_ha": 30, "k_kg_ha": 15, "source": "PAU Rabi Oilseeds Package 2025-26", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 75, "p_kg_ha": 15, "k_kg_ha": 0, "source": "PAU Rabi Oilseeds Package 2025-26", "year": 2026, "verified": true }
+  },
+  "cotton": {
+    "low": { "n_kg_ha": 130, "p_kg_ha": 40, "k_kg_ha": 30, "source": "PAU Cotton Bt Package 2026", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 105, "p_kg_ha": 30, "k_kg_ha": 20, "source": "PAU Cotton Bt Package 2026", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 80, "p_kg_ha": 15, "k_kg_ha": 0, "source": "PAU Cotton Bt Package 2026", "year": 2026, "verified": true }
+  },
+  "maize": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 75, "k_kg_ha": 40, "source": "PAU Maize Package 2026", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 125, "p_kg_ha": 60, "k_kg_ha": 30, "source": "PAU Maize Package 2026", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 95, "p_kg_ha": 45, "k_kg_ha": 0, "source": "PAU Maize Package 2026", "year": 2026, "verified": true }
+  },
+  "potato": {
+    "low": { "n_kg_ha": 225, "p_kg_ha": 80, "k_kg_ha": 80, "source": "CPRI Jalandhar / PAU Vegetable PoP", "year": 2026, "verified": false },
+    "medium": { "n_kg_ha": 185, "p_kg_ha": 62, "k_kg_ha": 62, "source": "CPRI Jalandhar / PAU Vegetable PoP", "year": 2026, "verified": false },
+    "high": { "n_kg_ha": 140, "p_kg_ha": 45, "k_kg_ha": 45, "source": "CPRI Jalandhar / PAU Vegetable PoP", "year": 2026, "verified": false }
+  },
+  "gram": {
+    "low": { "n_kg_ha": 20, "p_kg_ha": 50, "k_kg_ha": 25, "source": "Indicative PAU Pulses PoP", "year": 2026, "verified": false },
+    "medium": { "n_kg_ha": 15, "p_kg_ha": 40, "k_kg_ha": 20, "source": "Indicative PAU Pulses PoP", "year": 2026, "verified": false },
+    "high": { "n_kg_ha": 10, "p_kg_ha": 25, "k_kg_ha": 0, "source": "Indicative PAU Pulses PoP", "year": 2026, "verified": false }
+  }
+}

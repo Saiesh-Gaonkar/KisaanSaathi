@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "description": "State NPK fertilizer recommendations (kg/ha) by crop and ICAR nutrient rating class for Haryana.",
+    "source": "CCSHAU Hisar Package of Practices (Rabi & Kharif 2026)",
+    "year": 2026,
+    "version": "2.5A"
+  },
+  "wheat": {
+    "low": { "n_kg_ha": 180, "p_kg_ha": 75, "k_kg_ha": 50, "source": "CCSHAU Hisar Rabi PoP 2025-26", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 150, "p_kg_ha": 60, "k_kg_ha": 30, "source": "CCSHAU Hisar Rabi PoP 2025-26", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 115, "p_kg_ha": 45, "k_kg_ha": 0, "source": "CCSHAU Hisar Rabi PoP 2025-26", "year": 2026, "verified": true }
+  },
+  "mustard": {
+    "low": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 35, "source": "CCSHAU Hisar Raya/Mustard PoP", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 80, "p_kg_ha": 40, "k_kg_ha": 25, "source": "CCSHAU Hisar Raya/Mustard PoP", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 60, "p_kg_ha": 30, "k_kg_ha": 0, "source": "CCSHAU Hisar Raya/Mustard PoP", "year": 2026, "verified": true }
+  },
+  "bajra": {
+    "low": { "n_kg_ha": 100, "p_kg_ha": 50, "k_kg_ha": 25, "source": "CCSHAU Bajra Package of Practices", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 80, "p_kg_ha": 40, "k_kg_ha": 20, "source": "CCSHAU Bajra Package of Practices", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 60, "p_kg_ha": 30, "k_kg_ha": 0, "source": "CCSHAU Bajra Package of Practices", "year": 2026, "verified": true }
+  },
+  "paddy": {
+    "low": { "n_kg_ha": 150, "p_kg_ha": 60, "k_kg_ha": 40, "source": "CCSHAU Kharif PoP", "year": 2026, "verified": true },
+    "medium": { "n_kg_ha": 125, "p_kg_ha": 50, "k_kg_ha": 30, "source": "CCSHAU Kharif PoP", "year": 2026, "verified": true },
+    "high": { "n_kg_ha": 95, "p_kg_ha": 35, "k_kg_ha": 0, "source": "CCSHAU Kharif PoP", "year": 2026, "verified": true }
+  },
+  "gram": {
+    "low": { "n_kg_ha": 25, "p_kg_ha": 60, "k_kg_ha": 25, "source": "Indicative CCSHAU Pulses PoP", "year": 2026, "verified": false },
+    "medium": { "n_kg_ha": 20, "p_kg_ha": 50, "k_kg_ha": 20, "source": "Indicative CCSHAU Pulses PoP", "year": 2026, "verified": false },
+    "high": { "n_kg_ha": 15, "p_kg_ha": 35, "k_kg_ha": 0, "source": "Indicative CCSHAU Pulses PoP", "year": 2026, "verified": false }
+  },
+  "cotton": {
+    "low": { "n_kg_ha": 135, "p_kg_ha": 60, "k_kg_ha": 40, "source": "Indicative CCSHAU Cotton PoP", "year": 2026, "verified": false },
+    "medium": { "n_kg_ha": 110, "p_kg_ha": 50, "k_kg_ha": 30, "source": "Indicative CCSHAU Cotton PoP", "year": 2026, "verified": false },
+    "high": { "n_kg_ha": 85, "p_kg_ha": 35, "k_kg_ha": 0, "source": "Indicative CCSHAU Cotton PoP", "year": 2026, "verified": false }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "language": "mr",
+  "intents": {
+    "PESTICIDE_DOSE_REFUSAL": {
+      "priority": 100,
+      "keywords": ["कोणते औषध", "कीटकनाशक नाव", "किती मिली", "फवारणी प्रमाण", "औषधाची मात्रा"]
+    },
+    "LOAN_SUBSIDY_OUT_OF_SCOPE": {
+      "priority": 95,
+      "keywords": ["कर्ज", "अनुदान", "सब्सिडी", "पीक विमा", "पीएम किसान"]
+    },
+    "SHC_SCAN": {
+      "priority": 90,
+      "keywords": ["मृदा आरोग्य पत्रिका", "माती आरोग्य कार्ड", "कार्ड स्कॅन"]
+    },
+    "CONFIRM_ACTION": {
+      "priority": 85,
+      "exact_tokens": ["हो", "होय", "ठीक आहे", "पुष्टी"]
+    },
+    "SEASONAL_RISK": {
+      "priority": 75,
+      "keywords": ["धुके", "थंडी", "उष्णतेची लाट", "करपा धोका"]
+    },
+    "SPRAY_WINDOW": {
+      "priority": 70,
+      "keywords": ["फवारणी", "स्प्रे"]
+    },
+    "IRRIGATION_CHECK": {
+      "priority": 65,
+      "keywords": ["सिंचन", "पाणी द्यायचे", "पाणी देऊ", "पाणी दिले", "काल पाणी", "ओलावा", "ठिबक", "पंप"]
+    },
+    "SELL_OR_HOLD": {
+      "priority": 60,
+      "keywords": ["विक्री", "विकावे", "बाजार", "मंडी", "एमएसपी", "शीतगृह", "गोदाम", "भाव"],
+      "negations": ["विकू नका", "विकायचे नाही"]
+    },
+    "SOIL_HEALTH": {
+      "priority": 55,
+      "keywords": ["खत", "युरिया", "डीएपी", "माती तपासणी", "एनपीके"]
+    },
+    "PLOT_SETUP": {
+      "priority": 50,
+      "keywords": ["नवीन शेत", "नवीन प्लॉट", "शेत जोडा", "प्लॉट जोडा"]
+    },
+    "GREETING": {
+      "priority": 20,
+      "exact_tokens": ["नमस्कार", "नमस्ते"]
+    }
+  }
+}

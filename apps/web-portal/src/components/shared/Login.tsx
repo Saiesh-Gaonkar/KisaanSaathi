@@ -102,15 +102,20 @@ export const Login: React.FC = () => {
     }
   };
 
-  const handleDemoLogin = () => {
-    enterDemoMode('farmer');
-    navigate('/farmer');
+  const handleDemoLogin = async () => {
+    setLoading(true);
+    try {
+      await enterDemoMode('farmer');
+      navigate('/farmer');
+    } finally {
+      setLoading(false);
+    }
   };
 
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center p-4 bg-gradient-to-br from-emerald-50 via-slate-50 to-green-50">
-      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl border border-slate-200 p-8 space-y-6">
+    <div className="min-h-[calc(100dvh-3.5rem)] flex items-center justify-center p-3 sm:p-4 bg-gradient-to-br from-emerald-50 via-slate-50 to-green-50">
+      <div className="max-w-md w-full bg-white rounded-2xl shadow-xl border border-slate-200 p-5 sm:p-8 space-y-5 sm:space-y-6">
         
         {/* Header */}
         <div className="text-center space-y-2">

@@ -1,0 +1,16 @@
+{
+  "state_code": "KA",
+  "state_name": "Karnataka",
+  "local_area_unit": "guntha",
+  "bigha_to_acre": null,
+  "maund_to_qtl": null,
+  "supported_languages": ["kn", "en", "hi"],
+  "electricity_schedule_windows": [
+    { "name": "morning_3phase", "start": "06:00", "end": "11:00", "start_hour": 6, "end_hour": 11 },
+    { "name": "evening_3phase", "start": "17:00", "end": "21:00", "start_hour": 17, "end_hour": 21 }
+  ],
+  "default_mandi_fee_mode": "karnataka_statutory",
+  "kvk_helpline": "1800-180-1551",
+  "source": "Karnataka Dept. of Agriculture & BESCOM/HESCOM Rural Feeder Roster",
+  "verified": true
+}

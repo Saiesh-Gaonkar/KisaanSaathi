@@ -1,0 +1,325 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "batch_id", "order": "ASCENDING" },
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "batch_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "buyer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "buyer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "demo_owner_uid", "order": "ASCENDING" },
+        { "fieldPath": "batch_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "demo_owner_uid", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "buyer_bids",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "expires_at", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "transporter_routes",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "transporter_id", "order": "ASCENDING" },
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "transporter_routes",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "is_backhaul", "order": "DESCENDING" },
+        { "fieldPath": "available_until", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "transporter_routes",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "transporter_routes",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "demo_owner_uid", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "buyer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "transporter_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "buyer_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "transporter_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "demo_owner_uid", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "deals_and_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "pickup_deadline", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "inventory_batches",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "farmer_id", "order": "ASCENDING" },
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "harvest_date", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "inventory_batches",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "crop_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "inventory_batches",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "location.district_code", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "inventory_batches",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "inventory_batches",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "is_demo", "order": "ASCENDING" },
+        { "fieldPath": "demo_owner_uid", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "advisories",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "user_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "disease_scans",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "user_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "notifications",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "user_id", "order": "ASCENDING" },
+        { "fieldPath": "read", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "simulation_runs",
+      "fieldPath": "recommendations",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "simulation_runs",
+      "fieldPath": "rejected_bids",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "simulation_runs",
+      "fieldPath": "input_snapshot",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "advisories",
+      "fieldPath": "tool_outputs",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "idempotency_keys",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "telegram_links",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "mandi_prices_cache",
+      "fieldPath": "ttl_expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "weather_cache",
+      "fieldPath": "ttl_expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "soil_cache",
+      "fieldPath": "ttl_expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "weather_cache",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "advisor_sessions",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "rate_limits",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    },
+    {
+      "collectionGroup": "advisories",
+      "fieldPath": "expires_at",
+      "ttl": true,
+      "indexes": []
+    }
+  ]
+}

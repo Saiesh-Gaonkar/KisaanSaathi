@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "total": 3,
+  "records": [
+    {
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "market": "Khanna",
+      "commodity": "Wheat",
+      "variety": "Dara",
+      "arrival_date": "25/11/2026",
+      "min_price": "2480",
+      "max_price": "2640",
+      "modal_price": "2560"
+    },
+    {
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "market": "Jagraon",
+      "commodity": "Wheat",
+      "variety": "HD-3086",
+      "arrival_date": "25/11/2026",
+      "min_price": "2500",
+      "max_price": "2660",
+      "modal_price": "2585"
+    },
+    {
+      "state": "Punjab",
+      "district": "Patiala",
+      "market": "Rajpura",
+      "commodity": "Wheat",
+      "variety": "Dara",
+      "arrival_date": "25/11/2026",
+      "min_price": "2475",
+      "max_price": "2620",
+      "modal_price": "2545"
+    }
+  ]
+}

@@ -38,9 +38,9 @@ const RootRedirect: React.FC = () => {
 
 export const AppContent: React.FC = () => {
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
+    <div className="min-h-dvh bg-slate-50 flex flex-col font-sans overflow-x-clip">
       <Navbar />
-      <main className="flex-grow">
+      <main className="flex-grow pb-24 md:pb-0">
         <Routes>
           <Route path="/" element={<RootRedirect />} />
           <Route path="/login" element={<Login />} />
@@ -89,15 +89,15 @@ export const AppContent: React.FC = () => {
         </Routes>
       </main>
 
-      {/* Clean Hackathon Phase 1 Footer */}
-      <footer className="border-t border-slate-200 py-6 bg-white text-center text-xs text-slate-500">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <div className="flex items-center space-x-2">
-            <span className="font-bold text-slate-800">KisaanSathi Web Portal</span>
-            <span>• Phase 2 — Multi-Agent AI Simulation Engine</span>
+      {/* App Footer */}
+      <footer className="border-t border-slate-200 py-5 pb-24 md:pb-6 bg-white text-center text-xs text-slate-500">
+        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-1.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-2">
+            <span className="font-bold text-slate-800">KisaanSaathi Web Portal</span>
+            <span>• Phase 3 — Voice Advisor &amp; Multi-Agent Agri Exchange</span>
           </div>
-          <div className="text-slate-400">
-            Powered by CrewAI × Gemini × Google Cloud &amp; Firebase • Built for Indian Agriculture
+          <div className="text-[11px] text-slate-400">
+            Powered by CrewAI × Gemini × Google Cloud &amp; Firebase
           </div>
         </div>
       </footer>

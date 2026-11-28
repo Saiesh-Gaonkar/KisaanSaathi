@@ -1,0 +1,48 @@
+{
+  "_meta": {
+    "description": "ICAR soil fertility rating boundaries for NPK classification.",
+    "source": "ICAR Soil Test Crop Response (STCR) Project; Tandon, H.L.S. (2005) Methods of Analysis of Soils, Plants, Waters and Fertilizers, FDCO",
+    "year": 2024,
+    "verified": true,
+    "version": "2.5A"
+  },
+  "nitrogen": {
+    "unit": "n_kg_ha",
+    "low": { "max": 280.0 },
+    "medium": { "min": 280.1, "max": 560.0 },
+    "high": { "min": 560.1 }
+  },
+  "phosphorus": {
+    "unit": "p_kg_ha",
+    "low": { "max": 25.0 },
+    "medium": { "min": 25.1, "max": 56.0 },
+    "high": { "min": 56.1 }
+  },
+  "potassium": {
+    "unit": "k_kg_ha",
+    "low": { "max": 108.0 },
+    "medium": { "min": 108.1, "max": 280.0 },
+    "high": { "min": 280.1 }
+  },
+  "organic_carbon": {
+    "unit": "oc_pct",
+    "low": { "max": 0.50 },
+    "medium": { "min": 0.51, "max": 0.75 },
+    "high": { "min": 0.76 }
+  },
+  "ph": {
+    "unit": "ph",
+    "strongly_acidic": { "max": 5.5 },
+    "moderately_acidic": { "min": 5.5, "max": 6.5 },
+    "neutral": { "min": 6.5, "max": 7.5 },
+    "moderately_alkaline": { "min": 7.5, "max": 8.5 },
+    "strongly_alkaline": { "min": 8.5 }
+  },
+  "electrical_conductivity": {
+    "unit": "ec_ds_m",
+    "normal": { "max": 1.0 },
+    "slightly_saline": { "min": 1.0, "max": 2.0 },
+    "moderately_saline": { "min": 2.0, "max": 4.0 },
+    "highly_saline": { "min": 4.0 }
+  }
+}

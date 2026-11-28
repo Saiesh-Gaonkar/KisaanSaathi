@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "description": "Agronomy constants for soil-water balance, paddy AWD, spray window, and holding interest.",
+    "sources": ["FAO-56 Irrigation and Drainage Paper", "ICAR Package of Practices", "PAU Extension Bulletins"],
+    "version": "2.5A"
+  },
+  "soil_hydraulic_properties": {
+    "_description": "Per texture_class field capacity (FC), wilting point (WP) in m³/m³, and available water capacity (AWC) in mm/m.",
+    "sandy": { "fc_m3_m3": 0.12, "wp_m3_m3": 0.04, "awc_mm_per_m": 80.0 },
+    "sandy_loam": { "fc_m3_m3": 0.22, "wp_m3_m3": 0.09, "awc_mm_per_m": 130.0 },
+    "loam": { "fc_m3_m3": 0.31, "wp_m3_m3": 0.14, "awc_mm_per_m": 170.0 },
+    "clay_loam": { "fc_m3_m3": 0.36, "wp_m3_m3": 0.19, "awc_mm_per_m": 170.0 },
+    "clay": { "fc_m3_m3": 0.42, "wp_m3_m3": 0.25, "awc_mm_per_m": 170.0 }
+  },
+  "irrigation_efficiency": {
+    "_description": "Application efficiency by irrigation method. No 'rainfed' entry — rainfed triggers NOT_APPLICABLE_RAINFED.",
+    "drip": 0.90,
+    "sprinkler": 0.75,
+    "flood": 0.55
+  },
+  "paddy_awd": {
+    "_description": "Paddy AWD constants per ICAR/PAU Package of Practices.",
+    "transplanted_preharvest_drain_days": 14,
+    "dsr_preharvest_drain_days": 10,
+    "flowering_ponded_target_cm": [2.0, 5.0],
+    "awd_safe_threshold_cm": 15.0,
+    "establishment_saturation_days": 15,
+    "establishment_ponded_cm": 2.0,
+    "awd_irrigate_to_cm": 5.0,
+    "source": "ICAR-IIRR Technical Bulletin No. 71; PAU Package of Practices Kharif 2026",
+    "verified": true
+  },
+  "spray_window": {
+    "_description": "Spray application safety thresholds. Product/dose always deferred to KVK.",
+    "min_wind_kmh": 3.0,
+    "max_wind_kmh": 15.0,
+    "max_temp_c": 35.0,
+    "min_rain_free_hours": 6,
+    "rain_prob_block_pct": 40,
+    "source": "ICAR Good Plant Protection Practices; CIB&RC Label Requirements",
+    "verified": true
+  },
+  "holding_interest": {
+    "_description": "Default annual working capital interest rate for holding cost computation.",
+    "annual_working_capital_rate_pct": "9.0",
+    "source": "RBI KCC interest rate ceiling 2026-27",
+    "verified": true
+  }
+}

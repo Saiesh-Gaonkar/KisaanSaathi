@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "default_fee_mode": "karnataka_statutory",
+  "modes": {
+    "karnataka_statutory": {
+      "mode": "karnataka_statutory",
+      "tau_cess": 0.0,
+      "mu_commission": 0.0,
+      "omega_weighing_hamali": 15.0,
+      "statutory_bearer": "BUYER",
+      "statutory_note": "Karnataka APMC Act 1966 Sections 65(2) & 78(1): market cess and agent commission are legally payable by the buyer, not the farmer. Only physical yard handling (hamali/weighing at Rs 15.0/qtl) is deducted from farmer settlement."
+    },
+    "passthrough_estimate": {
+      "mode": "passthrough_estimate",
+      "tau_cess": 0.015,
+      "mu_commission": 0.0225,
+      "omega_weighing_hamali": 15.0,
+      "statutory_bearer": "FARMER_PASSTHROUGH",
+      "statutory_note": "Worst-case / informal patti & interstate mandi estimate: models buyer-passed cess (1.5%), commission (2.25%), and hamali/weighing (Rs 15.0/qtl)."
+    }
+  },
+  "states": {
+    "Karnataka": {
+      "default_mode": "karnataka_statutory",
+      "buyer_statutory_cess_pct": 1.0,
+      "buyer_statutory_commission_cap_pct": 2.0,
+      "fruits_veg_cess_note": "State exemptions/reductions may apply on notified fruits and vegetables; farmer-borne statutory cess and commission remain 0%.",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "KA": {
+      "default_mode": "karnataka_statutory",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "Maharashtra": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "MH": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "Punjab": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "PB": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "Haryana": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "HR": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "Madhya Pradesh": {
+      "default_mode": "passthrough_estimate",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    },
+    "default": {
+      "default_mode": "karnataka_statutory",
+      "yard_hamali_weighing_inr_per_qtl": 15.0
+    }
+  }
+}
